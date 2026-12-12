@@ -2,10 +2,107 @@
    PINTARKITA - Responsive Styling (Mobile & Desktop Multi-Screen Adaptation)
    ========================================================================== */
 
+/* Large Tablets & Compact Laptops (992px - 1180px) */
+@media (max-width: 1180px) {
+  .brand-vertical-divider,
+  .brand-company-stack {
+    display: none;
+  }
+
+  .desktop-nav-menu {
+    gap: 0.25rem;
+  }
+
+  .top-nav-link {
+    font-size: 0.85rem;
+    padding: 0.44rem 0.72rem;
+  }
+
+  .beranda-trust-ribbon {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 1.15rem 1.25rem;
+    gap: 1rem 1.25rem;
+  }
+
+  .trust-divider {
+    display: none;
+  }
+
+  .trust-center-medallion {
+    order: -1;
+    width: 100%;
+    justify-content: center;
+    margin: 0 0 0.25rem 0;
+  }
+
+  .trust-item {
+    flex: 0 1 44%;
+  }
+}
+
 /* Medium Devices (Tablets, 768px - 991px) */
 @media (max-width: 991px) {
   .menu-icons-grid {
     grid-template-columns: repeat(3, 1fr);
+    gap: 1.35rem 1rem;
+  }
+
+  .beranda-hero-showcase {
+    padding: 2rem 0 4.5rem;
+  }
+
+  .beranda-hero-container {
+    min-height: 340px;
+  }
+
+  .beranda-hero-scrim {
+    background: linear-gradient(
+      90deg,
+      rgba(246, 250, 255, 0.96) 0%,
+      rgba(244, 249, 255, 0.88) 48%,
+      rgba(240, 247, 255, 0.25) 75%
+    );
+  }
+
+  .hero-script-accent {
+    font-size: 1.45rem;
+    right: 0.75rem;
+  }
+
+  .flipbook-wrapper {
+    padding: 0;
+  }
+
+  .book-page-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    min-height: auto;
+  }
+
+  .book-page-info {
+    padding: 2rem 3.5rem 2.25rem;
+  }
+
+  .book-page-visual {
+    order: -1;
+    background: transparent;
+    justify-content: center;
+  }
+
+  .book-page-visual::after {
+    background: linear-gradient(180deg, rgba(236, 245, 255, 0) 72%, #ECF5FF 100%);
+  }
+
+  .book-page-visual.is-portrait .book-poster-img,
+  .book-page-visual.is-landscape .book-poster-img,
+  .book-poster-img {
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    margin: 0;
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 
   .grid-4 {
@@ -98,84 +195,270 @@
 
   /* Enterprise Brand Frame Smartphone Adaptation */
   .enterprise-brand-frame {
-    padding: 0.3rem 0.65rem 0.3rem 0.45rem;
-    gap: 0.6rem;
-    border-radius: 12px;
+    padding: 0.1rem 0;
+    gap: 0.5rem;
   }
 
   .brand-emblem-wrap {
-    width: 40px;
-    height: 40px;
+    width: 36px;
+    height: 36px;
   }
 
   .brand-emblem-img {
-    width: 38px;
-    height: 38px;
+    width: 36px;
+    height: 36px;
   }
 
   .brand-name-pintar,
   .brand-name-kita {
-    font-size: 1.35rem;
+    font-size: 1.28rem;
   }
 
-  .brand-company-label {
-    font-size: 0.58rem;
-    letter-spacing: 0.04em;
-    padding: 0.12rem 0.35rem;
+  .brand-tagline-row {
+    font-size: 0.46rem;
+    letter-spacing: 0.12em;
   }
 
-  /* Wallet summary card mobile */
-  .wallet-summary-card {
-    padding: 1.25rem;
+  .btn-header-chat {
+    padding: 0.42rem 0.85rem 0.42rem 0.5rem;
+    font-size: 0.78rem;
+    gap: 0.4rem;
   }
 
-  .user-greeting h2 {
-    font-size: 1.25rem;
+  .btn-header-chat-icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.68rem;
   }
 
-  .quick-stats-strip {
-    grid-template-columns: repeat(2, 1fr);
-    padding: 0.75rem;
-    gap: 0.75rem;
+  /* Mobile Beranda Hero Showcase */
+  .beranda-hero-showcase {
+    padding: 1.35rem 0 3.25rem;
+    background: linear-gradient(180deg, #F4F9FF 0%, #E7F2FF 100%);
   }
 
-  .q-stat-val {
-    font-size: 1.1rem;
+  .beranda-hero-bg-wrap,
+  .hero-script-accent {
+    display: none;
   }
 
-  .q-stat-lbl {
-    font-size: 0.7rem;
+  .beranda-hero-container {
+    flex-direction: column;
+    align-items: stretch;
+    min-height: auto;
+    gap: 1.25rem;
   }
 
-  /* 6 Menu grid in mobile - 3 columns x 2 rows (like KAI Superapp in Image 2) */
+  .beranda-hero-content {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .hero-pill-badge {
+    font-size: 0.75rem;
+    padding: 0.34rem 0.85rem 0.34rem 0.45rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .hero-pill-trophy {
+    width: 22px;
+    height: 22px;
+    font-size: 0.66rem;
+  }
+
+  .hero-main-heading {
+    font-size: 1.72rem;
+    line-height: 1.18;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero-highlight-pill {
+    font-size: 1.02rem;
+    padding: 0.34rem 0.78rem;
+    border-radius: 10px;
+    line-height: 1.3;
+  }
+
+  .hero-lead-text {
+    font-size: 0.91rem;
+    line-height: 1.58;
+    margin-bottom: 1.15rem;
+  }
+
+  .hero-cta-row {
+    gap: 0.65rem;
+  }
+
+  .btn-hero-primary,
+  .btn-hero-secondary {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 0.72rem 1.05rem;
+    font-size: 0.85rem;
+  }
+
+  .beranda-hero-mobile-visual {
+    display: block;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 34px -10px rgba(10, 46, 122, 0.24);
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    background: #E8F3FF;
+  }
+
+  .hero-mobile-team-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: 86% 18%;
+    display: block;
+  }
+
+  .hero-mobile-script-tag {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(8px);
+    padding: 0.22rem 0.72rem;
+    border-radius: var(--radius-full);
+    font-family: 'Caveat', cursive;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #0D2B6B;
+    box-shadow: 0 4px 12px rgba(10, 46, 122, 0.14);
+  }
+
+  .hero-wave-divider {
+    height: 46px;
+  }
+
+  /* Ecosystem Header Mobile */
+  .beranda-ecosystem-band {
+    padding: 0.35rem 0 2.6rem;
+  }
+
+  .eco-section-header {
+    margin-bottom: 1.65rem;
+  }
+
+  .eco-header-line {
+    display: none;
+  }
+
+  .eco-pill-title {
+    font-size: 1.08rem;
+    padding: 0.46rem 1.35rem;
+  }
+
+  .eco-section-subtitle {
+    font-size: 0.88rem;
+    padding: 0 0.5rem;
+  }
+
+  /* 6 Menu grid in mobile - clean 2 columns x 3 rows with full readable titles & subtitles */
   .menu-icons-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.75rem;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem 0.8rem;
   }
 
   .product-menu-item {
-    padding: 0.85rem 0.4rem;
+    padding: 1.45rem 0.65rem 1.15rem;
+    border-radius: 18px;
+  }
+
+  .menu-pill-badge {
+    font-size: 0.58rem;
+    padding: 0.22rem 0.64rem;
+    top: -10px;
   }
 
   .menu-icon-squircle {
-    width: 68px;
-    height: 68px;
-    border-radius: 18px;
-    margin-bottom: 0.5rem;
-    padding: 7px;
+    width: 66px;
+    height: 66px;
+    border-radius: 16px;
+    margin-bottom: 0.65rem;
+    padding: 5px;
   }
 
   .menu-title {
-    font-size: 0.88rem;
+    font-size: 0.9rem;
   }
 
   .menu-subtitle {
-    display: none; /* Hide long subtitle on mobile icon buttons */
+    display: -webkit-box;
+    font-size: 0.72rem;
+    padding-right: 0.85rem;
   }
 
-  /* 3D Flip-Book Showcase Mobile */
+  .eco-card-arrow {
+    width: 22px;
+    height: 22px;
+    bottom: 8px;
+    right: 8px;
+    font-size: 0.58rem;
+  }
+
+  /* Mobile Trust Ribbon */
+  .beranda-trust-ribbon {
+    margin-top: 1.75rem;
+    border-radius: 20px;
+    padding: 1.1rem 0.9rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.9rem 0.65rem;
+  }
+
+  .trust-divider {
+    display: none;
+  }
+
+  .trust-center-medallion {
+    grid-column: 1 / -1;
+    order: -1;
+    margin: 0 0 0.25rem 0;
+    padding: 0.65rem 1rem;
+    border-radius: 16px;
+  }
+
+  .trust-gold-medal {
+    width: 38px;
+    height: 38px;
+    font-size: 1.05rem;
+  }
+
+  .trust-center-text strong {
+    font-size: 0.9rem;
+  }
+
+  .trust-center-text span {
+    font-size: 0.74rem;
+  }
+
+  .trust-item {
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+
+  .trust-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    font-size: 0.85rem;
+  }
+
+  .trust-text strong {
+    font-size: 0.78rem;
+  }
+
+  .trust-text span {
+    font-size: 0.66rem;
+  }
+
+  /* 3D Flip-Book Showcase Mobile (Full-Bleed Edge-to-Edge Poster + Clean Info Below) */
   .flipbook-wrapper {
-    padding: 1.5rem 1rem;
+    padding: 0;
     border-radius: 20px;
   }
 
@@ -185,33 +468,92 @@
 
   .book-page-grid {
     grid-template-columns: 1fr;
-    gap: 1.5rem;
+    gap: 0;
+    min-height: auto;
+  }
+
+  .book-page-visual {
+    order: -1;
+    background: transparent;
+  }
+
+  .book-page-info {
+    padding: 1.25rem 1.1rem 1.5rem;
+  }
+
+  .book-tag-pill {
+    font-size: 0.74rem;
+    padding: 0.36rem 0.9rem;
+    margin-bottom: 0.8rem;
   }
 
   .book-heading {
-    font-size: 1.5rem;
+    font-size: 1.44rem;
+    line-height: 1.2;
   }
 
   .book-desc {
-    font-size: 0.9rem;
+    font-size: 0.89rem;
+    margin-bottom: 1rem;
   }
 
+  .book-highlights {
+    gap: 0.55rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .b-highlight-item {
+    font-size: 0.85rem;
+    gap: 0.6rem;
+  }
+
+  .book-actions {
+    gap: 0.65rem;
+  }
+
+  .btn-book-primary,
+  .btn-book-secondary {
+    flex: 1 1 auto;
+    padding: 0.72rem 1.05rem;
+    font-size: 0.85rem;
+  }
+
+  .book-poster-frame {
+    border-radius: 0;
+  }
+
+  .book-page-visual.is-portrait .book-poster-img,
+  .book-page-visual.is-landscape .book-poster-img,
   .book-poster-img {
-    max-height: 380px;
+    max-height: none;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: 0;
+    -webkit-mask-image: linear-gradient(to bottom, #000 94%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 94%, transparent 100%);
+  }
+
+  .book-page-turn-hint {
+    bottom: 10px;
+    right: 10px;
+    font-size: 0.7rem;
+    padding: 0.38rem 0.72rem;
   }
 
   .book-flip-nav {
-    width: 40px;
-    height: 40px;
-    font-size: 1rem;
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+    top: 24%;
   }
 
   .book-flip-prev {
-    left: 8px;
+    left: 6px;
   }
 
   .book-flip-next {
-    right: 8px;
+    right: 6px;
   }
 
   .solusi-aplikasi-title {
@@ -789,3 +1131,769 @@
   }
 }
 
+
+
+/* ==========================================================================
+   DEDICATED PINTAR UC LANDING PAGE RESPONSIVE (/#pintar-uc)
+   ========================================================================== */
+@media (max-width: 991px) {
+  .uc-lp-hero {
+    padding: 1.25rem 0 5.5rem;
+  }
+
+  .uc-lp-hero-scrim {
+    background: linear-gradient(
+      90deg,
+      rgba(248, 251, 255, 0.96) 0%,
+      rgba(244, 249, 255, 0.9) 50%,
+      rgba(238, 246, 255, 0.25) 78%
+    );
+  }
+
+  .uc-lp-script-callout {
+    right: 6%;
+    font-size: 1.55rem;
+  }
+
+  .uc-lp-floating-pillars {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.25rem 1.4rem;
+    gap: 1rem;
+  }
+
+  .uc-pillar-divider {
+    width: 100%;
+    height: 1px;
+  }
+
+  .uc-poster-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .uc-poster-visual-col {
+    order: -1;
+  }
+
+  .uc-why-grid,
+  .uc-dampak-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .uc-why-item::after {
+    display: none;
+  }
+
+  .uc-banner-inner {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .uc-lp-hero {
+    padding: 1rem 0 3.75rem;
+    background: linear-gradient(180deg, #F6FAFF 0%, #E7F2FF 100%);
+  }
+
+  .uc-lp-hero-bg,
+  .uc-lp-script-callout {
+    display: none;
+  }
+
+  .uc-lp-topbar-back {
+    margin-bottom: 1rem;
+  }
+
+  .uc-back-pill {
+    font-size: 0.76rem;
+    padding: 0.38rem 0.8rem;
+  }
+
+  .uc-haki-chip {
+    font-size: 0.7rem;
+    padding: 0.32rem 0.72rem;
+  }
+
+  .uc-lp-module-pill {
+    font-size: 0.76rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .uc-lp-h1 {
+    font-size: 1.82rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .uc-lp-lead {
+    font-size: 0.91rem;
+    margin-bottom: 1rem;
+  }
+
+  .uc-lp-hero-checks {
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .uc-lp-hero-checks li {
+    font-size: 0.86rem;
+  }
+
+  .uc-lp-hero-cta {
+    gap: 0.65rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .uc-btn-primary,
+  .uc-btn-secondary {
+    flex: 1 1 auto;
+    padding: 0.76rem 1.15rem;
+    font-size: 0.86rem;
+  }
+
+  .uc-lp-hero-mobile-visual {
+    display: block;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 34px -10px rgba(10, 46, 122, 0.24);
+    border: 2px solid rgba(255, 255, 255, 0.95);
+    background: #E8F3FF;
+  }
+
+  .uc-lp-mobile-img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: 82% 16%;
+    display: block;
+  }
+
+  .uc-lp-mobile-script {
+    position: absolute;
+    bottom: 10px;
+    left: 12px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    padding: 0.25rem 0.78rem;
+    border-radius: 999px;
+    font-family: 'Caveat', cursive;
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #0B2559;
+    box-shadow: 0 4px 12px rgba(10, 46, 122, 0.16);
+  }
+
+  .uc-lp-hero-wave {
+    height: 44px;
+  }
+
+  .uc-lp-pillars-wrap {
+    margin-top: -1.75rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .uc-lp-floating-pillars {
+    border-radius: 18px;
+    padding: 1.1rem;
+    gap: 0.85rem;
+  }
+
+  .uc-pillar-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.15rem;
+  }
+
+  .uc-pillar-text strong {
+    font-size: 0.95rem;
+  }
+
+  .uc-pillar-text span {
+    font-size: 0.78rem;
+  }
+
+  .uc-lp-poster-showcase {
+    padding: 0.75rem 0 2.75rem;
+  }
+
+  .uc-poster-switcher {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .uc-poster-tab {
+    flex: 1;
+    justify-content: center;
+    font-size: 0.74rem;
+    padding: 0.42rem 0.65rem;
+  }
+
+  .uc-seamless-poster-stage,
+  .uc-seamless-poster-img {
+    border-radius: 14px;
+  }
+
+  .uc-seamless-poster-img {
+    max-height: none;
+  }
+
+  .uc-section-h2 {
+    font-size: 1.55rem;
+  }
+
+  .uc-poster-cta-wrap {
+    align-items: stretch;
+  }
+
+  .uc-trust-micro {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .uc-lp-why-section,
+  .uc-lp-insights-section,
+  .uc-lp-sim-section {
+    padding: 2.5rem 0;
+  }
+
+  .uc-why-grid,
+  .uc-dampak-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .uc-why-item {
+    padding: 1rem;
+    background: #F8FBFF;
+    border-radius: 16px;
+  }
+
+  .uc-lp-bottom-banner {
+    padding: 4.5rem 0 3rem;
+  }
+
+  .uc-testimonial-col {
+    padding-left: 1rem;
+  }
+
+  .uc-quote-text {
+    font-size: 0.95rem;
+  }
+
+  .uc-cta-col h2 {
+    font-size: 1.48rem;
+  }
+
+  .uc-btn-orange {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .uc-trust-footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .uc-tf-slogan {
+    text-align: left;
+  }
+}
+
+
+/* ==========================================================================
+   DEDICATED PROFIL LANDING PAGE RESPONSIVE (/#profil)
+   ========================================================================== */
+@media (max-width: 991px) {
+  .profil-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .profil-visimisi-grid,
+  .profil-legal-grid,
+  .profil-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profil-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .profil-team-block #profile-advisors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .profil-hero-band {
+    padding: 1.75rem 0 4rem;
+    background: linear-gradient(180deg, #F6FAFF 0%, #E7F2FF 100%);
+  }
+
+  .profil-hero-bg-wrap {
+    display: none;
+  }
+
+  .profil-hero-inner {
+    flex-direction: column;
+    min-height: auto;
+    gap: 1.35rem;
+  }
+
+  .profil-hero-mobile-visual {
+    display: block;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 34px -10px rgba(10, 46, 122, 0.22);
+    border: 2px solid #ffffff;
+  }
+
+  .profil-mobile-img {
+    width: 100%;
+    height: 215px;
+    object-fit: cover;
+    object-position: right center;
+    display: block;
+  }
+
+  .profil-hero-h1 {
+    font-size: 1.78rem;
+  }
+
+  .profil-hero-sub-italic {
+    font-size: 0.98rem;
+  }
+
+  .profil-hero-desc {
+    font-size: 0.9rem;
+  }
+
+  .profil-duo-glass-card {
+    padding: 1.35rem 1.2rem;
+    border-radius: 20px;
+  }
+
+  .profil-hero-wave {
+    height: 52px;
+  }
+
+  .profil-vm-card,
+  .profil-legal-panel,
+  .profil-contact-bar {
+    padding: 1.45rem 1.15rem;
+    border-radius: 20px;
+  }
+
+  .profil-values-grid,
+  .profil-contact-items,
+  .profil-team-block #profile-advisors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profil-haki-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .profil-legal-table td {
+    display: block;
+    width: 100% !important;
+    padding: 0.25rem 0;
+    border-bottom: none;
+  }
+
+  .profil-legal-table tr {
+    display: block;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+  }
+
+  .partner-card-ticker {
+    min-width: 115px;
+    height: 92px;
+  }
+
+  .partner-logo-img {
+    max-width: 150px;
+    max-height: 78px;
+  }
+}
+
+
+/* ==========================================================================
+   DEDICATED PELATIHAN LANDING PAGE RESPONSIVE (/#pelatihan)
+   ========================================================================== */
+@media (max-width: 991px) {
+  .pelatihan-hero-band {
+    padding: 2rem 0 4.5rem;
+  }
+
+  .pelatihan-hero-scrim {
+    background: linear-gradient(
+      90deg,
+      rgba(248, 251, 255, 0.96) 0%,
+      rgba(244, 249, 255, 0.9) 52%,
+      rgba(238, 246, 255, 0.25) 78%
+    );
+  }
+
+  .pel-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .pelatihan-hero-band {
+    padding: 1.5rem 0 3.25rem;
+    background: linear-gradient(180deg, #F6FAFF 0%, #E7F2FF 100%);
+  }
+
+  .pelatihan-hero-bg {
+    display: none;
+  }
+
+  .pelatihan-hero-container {
+    flex-direction: column;
+    min-height: auto;
+    gap: 1.25rem;
+  }
+
+  .pel-hero-h1 {
+    font-size: 1.78rem;
+  }
+
+  .pel-hero-lead {
+    font-size: 0.9rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .pel-search-bar {
+    padding: 0.28rem 0.28rem 0.28rem 0.95rem;
+  }
+
+  .pel-search-input {
+    font-size: 0.84rem;
+  }
+
+  .pel-search-btn {
+    padding: 0.56rem 1rem;
+    font-size: 0.82rem;
+  }
+
+  .pel-hero-mobile-visual {
+    display: block;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 34px -10px rgba(10, 46, 122, 0.2);
+    border: 2px solid #ffffff;
+  }
+
+  .pel-mobile-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: 82% 18%;
+    display: block;
+  }
+
+  .pel-hero-wave {
+    height: 40px;
+  }
+
+  .pel-filter-strip {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 0.4rem;
+    scrollbar-width: none;
+  }
+
+  .pel-filter-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pelatihan-benefits-band {
+    padding: 2.5rem 0 4.5rem;
+  }
+
+  .pel-benefits-4grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pel-profesi-script {
+    align-self: center;
+    align-items: center;
+    font-size: 1.35rem;
+  }
+
+  .pel-profesi-img {
+    border-radius: 18px;
+  }
+
+  .pel-bottom-wave {
+    height: 46px;
+  }
+}
+
+
+/* ==========================================================================
+   DEDICATED ARTIKEL PAGE & JOURNAL MODAL RESPONSIVE (/#artikel)
+   ========================================================================== */
+@media (max-width: 767px) {
+  .artikel-hero-band {
+    padding: 1.5rem 0 3.75rem;
+    background: linear-gradient(180deg, #F6FAFF 0%, #E7F2FF 100%);
+  }
+
+  .artikel-hero-bg {
+    display: none;
+  }
+
+  .artikel-hero-container {
+    flex-direction: column;
+    min-height: auto;
+    gap: 1.25rem;
+  }
+
+  .art-hero-h1 {
+    font-size: 1.85rem;
+  }
+
+  .art-hero-lead {
+    font-size: 0.9rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .art-btn-orange {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .art-hero-mobile-visual {
+    display: block;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 34px -10px rgba(10, 46, 122, 0.2);
+    border: 2px solid #ffffff;
+  }
+
+  .art-mobile-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: 82% 16%;
+    display: block;
+  }
+
+  .art-hero-wave {
+    height: 46px;
+  }
+
+  .art-bottom-inner {
+    justify-content: center;
+  }
+
+  .art-bottom-script {
+    align-items: center;
+    font-size: 1.65rem;
+    text-align: center;
+  }
+
+  .journal-modal-topbar {
+    padding: 0.75rem 1rem;
+  }
+
+  .journal-masthead-brand span {
+    font-size: 0.68rem;
+  }
+
+  .journal-print-btn span {
+    display: none;
+  }
+
+  .journal-modal-body {
+    padding: 1.25rem 1.15rem 1.75rem !important;
+  }
+
+  .journal-prose-body p {
+    text-align: left;
+  }
+
+  .journal-consult-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .journal-wa-btn {
+    justify-content: center;
+  }
+}
+
+
+/* ==========================================================================
+   FULL-PAGE PELATIHAN SUB-VIEW RESPONSIVE (#view-pelatihan-detail)
+   ========================================================================== */
+@media (max-width: 991px) {
+  .lms-sub-card {
+    grid-template-columns: 1fr;
+    padding: 1.35rem;
+  }
+
+  .lms-sub-stage-band {
+    margin-top: -2.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .lms-sub-hero {
+    padding: 1.25rem 0 4.25rem;
+  }
+
+  .lms-sub-h1 {
+    font-size: 1.48rem;
+  }
+
+  .lms-sub-tagline {
+    font-size: 0.88rem;
+  }
+
+  .lms-sub-hero-wave {
+    height: 52px;
+  }
+
+  .lms-sub-stage-band {
+    margin-top: -1.5rem;
+    padding-bottom: 2rem;
+  }
+
+  .lms-sub-card {
+    padding: 1rem;
+    border-radius: 20px;
+    gap: 1.25rem;
+  }
+
+  .lms-video-meta,
+  .lms-pdf-stage,
+  .lms-pdf-sheet {
+    padding: 1rem;
+  }
+
+  .lms-ribbon-inner {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+
+  .lms-ribbon-item {
+    font-size: 0.85rem;
+    justify-content: center;
+  }
+}
+
+
+/* ==========================================================================
+   DEDICATED GALERI PAGE RESPONSIVE (/#galeri)
+   ========================================================================== */
+@media (max-width: 991px) {
+  .galeri-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .galeri-hero-collage {
+    justify-content: center;
+    max-width: 460px;
+    margin: 0 auto;
+  }
+
+  .gal-bottom-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gal-bottom-script {
+    align-items: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .galeri-hero-band {
+    padding: 1.5rem 0 3.75rem;
+    background: linear-gradient(180deg, #F6FAFF 0%, #E7F2FF 100%);
+  }
+
+  .galeri-hero-bg {
+    display: none;
+  }
+
+  .gal-hero-h1 {
+    font-size: 1.72rem;
+  }
+
+  .gal-hero-sub-italic {
+    font-size: 0.94rem;
+  }
+
+  .gal-hero-lead {
+    font-size: 0.88rem;
+  }
+
+  .gal-collage-main {
+    width: 88%;
+  }
+
+  .gal-collage-main img {
+    height: 185px;
+  }
+
+  .gal-collage-sub {
+    width: 48%;
+  }
+
+  .gal-collage-sub img {
+    height: 105px;
+  }
+
+  .gal-hero-wave {
+    height: 46px;
+  }
+
+  .gal-filter-strip {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 0.4rem;
+    scrollbar-width: none;
+  }
+
+  .gal-filter-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .gal-bottom-script {
+    font-size: 1.55rem;
+  }
+
+  .gal-trust-pill-bar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    border-radius: 22px;
+    padding: 1.25rem;
+    width: 100%;
+  }
+
+  .gal-tp-divider {
+    display: none;
+  }
+
+  .gal-bottom-wave {
+    height: 44px;
+  }
+}

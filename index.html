@@ -5,21 +5,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>PINTARKITA - Solusi Terpadu Manajemen Rumah Sakit & Fasyankes | PT. Akademi Profesional Indonesia</title>
   
-  <!-- Performance: DNS Prefetch & Preconnect -->
+  <!-- Performance: DNS Prefetch, Preconnect & Critical Hero Preload -->
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" as="image" href="assets/images/hero-beranda-team.jpg" fetchpriority="high">
   
   <!-- SEO Meta Tags -->
   <meta name="description" content="PINTARKITA adalah platform terpadu dari PT. Akademi Profesional Indonesia (AKAPRO) untuk Rumah Sakit (BLUD/RSUD/RS Swasta) dan Fasyankes: PINTAR UC (Unit Cost Clinical Pathway HAKI 000831709), PINTAR JP (Remunerasi Jaspel KPI HAKI 001299375), PINTAR MR (Manajemen Risiko Renstra HAKI 001299405), PINTAR PUAS, PINTAR KLINIK, PINTAR MMPI-2, dan Pelatihan Diklat RS. Hubungi WhatsApp: 085726112001.">
   <meta name="keywords" content="PINTARKITA, PT Akademi Profesional Indonesia, AKAPRO, Mukhsin Hadi, Unit Cost RS, Clinical Pathway, Remunerasi Jasa Pelayanan, KPI Rumah Sakit, Manajemen Risiko RS, Renstra RS, Survey Kepuasan Pasien, PINTAR UC, PINTAR JP, PINTAR MR, PINTAR PUAS, PINTAR KLINIK, PINTAR MMPI-2, Bimtek RS">
   <meta name="author" content="PT. Akademi Profesional Indonesia">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#0A3F97">
-  
+
   <!-- Open Graph / Facebook / WhatsApp -->
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="PINTARKITA - PT. Akademi Profesional Indonesia">
   <meta property="og:title" content="PINTARKITA - Solusi Manajemen Rumah Sakit & Fasyankes | PT. Akademi Profesional Indonesia">
   <meta property="og:description" content="Optimasi Nilai dengan Talenta Terampil Berbasis Teknologi. Solusi Unit Cost, Remunerasi Jaspel KPI, Manajemen Risiko, SIM Klinik, MMPI-2, dan Diklat Rumah Sakit.">
   <meta property="og:image" content="assets/images/pintar-uc-info.jpg">
+  <meta property="og:image:alt" content="PINTARKITA - Ekosistem Aplikasi Manajemen Rumah Sakit">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PINTARKITA - Solusi Manajemen Rumah Sakit & Fasyankes">
+  <meta name="twitter:description" content="Platform terpadu Unit Cost (ABC Modifikasi), Remunerasi Jaspel KPI, Manajemen Risiko, SKM PPID, SIM Klinik, MMPI-2, dan Bimtek RS.">
+  <meta name="twitter:image" content="assets/images/pintar-uc-info.jpg">
+
+  <!-- Structured Data (JSON-LD) for Rich Search Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "PT. Akademi Profesional Indonesia",
+        "alternateName": ["AKAPRO", "PINTARKITA"],
+        "description": "Perusahaan pengembangan SDM, konsultasi manajemen rumah sakit, bimbingan teknis, dan pengembang ekosistem aplikasi digital fasyankes PINTARKITA.",
+        "email": "akademiprofesional@gmail.com",
+        "telephone": "+62-857-2611-2001",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Perum Saphire Townhouse Blok C-3, Jl. Truntum, Kel. Krapyak, Kec. Pekalongan Utara",
+          "addressLocality": "Pekalongan",
+          "addressRegion": "Jawa Tengah",
+          "postalCode": "51147",
+          "addressCountry": "ID"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+62-857-2611-2001",
+          "contactType": "customer service",
+          "availableLanguage": ["Indonesian"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "name": "PINTARKITA",
+        "inLanguage": "id-ID",
+        "description": "Ekosistem Aplikasi Manajemen Rumah Sakit & Fasyankes Terpadu oleh PT. Akademi Profesional Indonesia."
+      },
+      {
+        "@type": "ItemList",
+        "name": "Ekosistem Aplikasi Rumah Sakit PINTARKITA",
+        "itemListElement": [
+          { "@type": "SoftwareApplication", "position": 1, "name": "PINTAR UC", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Sistem Manajemen Unit Cost Terintegrasi Rumah Sakit berbasis ABC Modifikasi & Clinical Pathway (HAKI No: 000831709)." },
+          { "@type": "SoftwareApplication", "position": 2, "name": "PINTAR JP", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Sistem Distribusi Insentif Jasa Pelayanan Terintegrasi KPI P1-P2-P3 & PPh 21 TER PMK 168 (HAKI No: 001299375)." },
+          { "@type": "SoftwareApplication", "position": 3, "name": "PINTAR MR", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Sistem Manajemen Risiko Terintegrasi Renstra Rumah Sakit Heatmap 5x5 sesuai Kepmenkes 1354/2024 (HAKI No: 001299405)." },
+          { "@type": "SoftwareApplication", "position": 4, "name": "PINTAR PUAS", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Platform Terintegrasi Manajemen Komplain, Survei Kepuasan Masyarakat 9 Unsur & PPID Rumah Sakit." },
+          { "@type": "SoftwareApplication", "position": 5, "name": "PINTAR KLINIK", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Sistem Keuangan Klinik Terintegrasi: Pendaftaran, Kasir, Manajemen Obat & BMHP, Aset, Laporan Keuangan & Perpajakan." },
+          { "@type": "SoftwareApplication", "position": 6, "name": "PINTAR MMPI2", "applicationCategory": "MedicalApplication", "operatingSystem": "Web", "description": "Aplikasi Psikotes MMPI-2 Digital 567 Soal Baku dengan Skoring T-Score Realtime untuk MCU Rumah Sakit." }
+        ]
+      }
+    ]
+  }
+  </script>
   
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/icons/pintarkita-circle.svg">
@@ -27,8 +87,9 @@
   <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
@@ -44,22 +105,22 @@
     <div class="header-top-accent-bar"></div>
     <div class="container">
       <div class="header-inner">
-        <!-- Enterprise Header Brand Frame: PINTARKITA -->
+        <!-- Enterprise Header Brand Lockup: PINTARKITA -->
         <div class="brand-link brand-home-link" title="PINTARKITA - PT. Akademi Profesional Indonesia">
           <div class="enterprise-brand-frame">
             <div class="brand-emblem-wrap">
-              <img src="assets/icons/pintarkita-circle.svg" alt="Logo PINTARKITA" class="brand-emblem-img">
-              <span class="brand-emblem-glow"></span>
+              <img src="assets/icons/pintarkita-circle.svg" alt="Logo PINTARKITA" class="brand-emblem-img" width="46" height="46">
             </div>
             <div class="brand-meta-group">
               <div class="brand-headline-row">
                 <span class="brand-wordmark-unified"><span class="brand-name-pintar">PINTAR</span><span class="brand-name-kita">KITA</span></span>
               </div>
-              <div class="brand-subline-row">
-                <span class="brand-company-label">
-                  <i class="fas fa-shield-alt text-primary"></i> PT. AKADEMI PROFESIONAL INDONESIA
-                </span>
-              </div>
+              <div class="brand-tagline-row">LEARN &bull; IMPROVE &bull; ADVANCE</div>
+            </div>
+            <span class="brand-vertical-divider" aria-hidden="true"></span>
+            <div class="brand-company-stack">
+              <span>PT. AKADEMI</span>
+              <span>PROFESIONAL INDONESIA</span>
             </div>
           </div>
         </div>
@@ -145,8 +206,9 @@
 
         <!-- Direct WhatsApp Action Header -->
         <div class="header-actions">
-          <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA%20(PT.%20Akademi%20Profesional%20Indonesia),%20saya%20ingin%20berkonsultasi%20mengenai%20solusi%20aplikasi%20dan%20bimtek%20manajemen%20rumah%20sakit." target="_blank" class="btn btn-success btn-sm pulse-glow">
-            <i class="fas fa-headset"></i> Chat Admin
+          <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA%20(PT.%20Akademi%20Profesional%20Indonesia),%20saya%20ingin%20berkonsultasi%20mengenai%20solusi%20aplikasi%20dan%20bimtek%20manajemen%20rumah%20sakit." target="_blank" class="btn-header-chat">
+            <span class="btn-header-chat-icon"><i class="fas fa-user-headset fa-headset"></i></span>
+            <span>Chat Admin</span>
           </a>
         </div>
       </div>
@@ -154,88 +216,248 @@
   </header>
 
   <!-- ========================================================================
-       SPA VIEW 1: BERANDA (Dashboard Superapp, 6 Core Menus, Banners)
+       SPA VIEW 1: BERANDA (Hero Ekosistem RS, 6 Aplikasi, Flipbook, Mitra, Galeri)
        ======================================================================== -->
   <main id="view-beranda" class="view-container active">
-    <div class="container">
-      
-      <!-- 6 Core Menu Applications Grid -->
-      <section class="menu-grid-section">
-        <div class="section-head-bar text-center" style="display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 2.25rem;">
-          <h2 class="ekosistem-rs-title">Ekosistem Aplikasi Rumah Sakit</h2>
-          <p class="ekosistem-rs-subtitle">Aplikasi yang sangat dibutuhkan oleh Direktur yang ingin memajukan Rumah Sakit</p>
+
+    <!-- HERO SECTION: Full-Bleed Airy Healthcare Ecosystem Banner -->
+    <section class="beranda-hero-showcase">
+      <div class="beranda-hero-bg-wrap" aria-hidden="true">
+        <img src="assets/images/hero-beranda-team.jpg" alt="" class="beranda-hero-bg-img" fetchpriority="high" decoding="sync">
+        <div class="beranda-hero-scrim"></div>
+      </div>
+
+      <div class="container beranda-hero-container">
+        <div class="beranda-hero-content">
+          <div class="hero-pill-badge">
+            <span class="hero-pill-trophy"><i class="fas fa-trophy"></i></span>
+            <span>Solusi Digital Terpadu untuk Rumah Sakit</span>
+          </div>
+
+          <h1 class="hero-main-heading">
+            <span class="hero-line-top">Bersama <span class="hero-word-pintar">PINTAR</span><span class="hero-word-kita">KITA</span></span>
+            <span class="hero-line-mid">Mewujudkan <span class="hero-word-rs">Rumah Sakit</span></span>
+            <span class="hero-highlight-pill">yang Lebih Cerdas, Profesional dan Unggul!</span>
+          </h1>
+
+          <p class="hero-lead-text">
+            Akses berbagai aplikasi unggulan, tingkatkan kompetensi, kelola risiko dengan lebih baik, dan raih kinerja terbaik dalam satu ekosistem.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#ekosistem-aplikasi" class="btn-hero-primary" id="btn-hero-mulai">
+              <i class="fas fa-rocket"></i>
+              <span>Mulai Sekarang</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <button type="button" class="btn-hero-secondary" onclick="window.PintarKita.switchView('profil')">
+              <span class="hero-play-dot"><i class="fas fa-play"></i></span>
+              <span>Kenali PINTARKITA</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile-only dedicated crisp team visual -->
+        <div class="beranda-hero-mobile-visual">
+          <img src="assets/images/hero-beranda-team.jpg" alt="Tim Profesional Kesehatan PINTARKITA" class="hero-mobile-team-img" loading="eager" decoding="async">
+          <div class="hero-mobile-script-tag">Belajar, Berkembang, Berprestasi!</div>
+        </div>
+
+        <!-- Desktop Top-Right Handwritten Script Accent -->
+        <div class="hero-script-accent" aria-hidden="true">
+          <span>Belajar, Berkembang,</span>
+          <span class="hero-script-indent">Berprestasi!</span>
+          <svg class="hero-script-underline" viewBox="0 0 180 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 13 C52 3, 124 2, 176 9" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Dynamic Blue & Golden-Orange Sweeping Wave Divider -->
+      <div class="hero-wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="waveBlueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#0A3F97"/>
+              <stop offset="45%" stop-color="#0066E6"/>
+              <stop offset="100%" stop-color="#0052D4"/>
+            </linearGradient>
+            <linearGradient id="waveGoldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#F59E0B"/>
+              <stop offset="60%" stop-color="#FF9500"/>
+              <stop offset="100%" stop-color="#FBBF24"/>
+            </linearGradient>
+          </defs>
+          <!-- Golden Accent Ribbon Right -->
+          <path d="M980 62 C1150 48 1310 24 1440 0 L1440 66 C1300 84 1140 88 960 80 Z" fill="url(#waveGoldGrad)"/>
+          <!-- Deep Blue Wave Sweep -->
+          <path d="M0 16 C220 96 480 102 740 80 C1040 54 1280 34 1440 18 L1440 120 L0 120 Z" fill="url(#waveBlueGrad)"/>
+          <!-- Clean Light Curve Transition into Ecosystem Band -->
+          <path d="M0 54 C260 112 560 98 840 76 C1100 56 1300 48 1440 42 L1440 120 L0 120 Z" fill="#F2F7FD"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ECOSYSTEM & TRUST RIBBON BAND -->
+    <section class="beranda-ecosystem-band" id="ekosistem-aplikasi">
+      <div class="container">
+        <div class="eco-section-header">
+          <div class="eco-pill-header-wrap">
+            <span class="eco-header-line"></span>
+            <h2 class="eco-pill-title">Ekosistem Aplikasi Rumah Sakit</h2>
+            <span class="eco-header-line"></span>
+          </div>
+          <p class="eco-section-subtitle">
+            Satu Platform, Banyak Solusi untuk Mendukung <strong>Kinerja Rumah Sakit Anda</strong>
+          </p>
         </div>
 
         <div class="menu-icons-grid">
           <!-- 1. PINTAR UC -->
-          <div class="product-menu-item" data-product="pintar-uc" title="Klik untuk Pelajari PINTAR UC">
-            <span class="menu-pill-badge">Unit Cost</span>
+          <div class="product-menu-item eco-card" data-product="pintar-uc" title="Klik untuk Pelajari PINTAR UC">
+            <span class="menu-pill-badge badge-unitcost">UNIT COST</span>
             <div class="menu-icon-squircle">
-              <img src="assets/icons/pintar-uc.svg" alt="PINTAR UC" class="menu-icon-svg">
+              <img src="assets/icons/pintar-uc.svg" alt="PINTAR UC" class="menu-icon-svg" width="76" height="76">
             </div>
-            <h4 class="menu-title">PINTAR UC</h4>
-            <p class="menu-subtitle">Unit Cost & Clinical Pathway</p>
+            <h3 class="menu-title">PINTAR UC</h3>
+            <p class="menu-subtitle">Unit Cost &amp; Clinical Pathway</p>
+            <span class="eco-card-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
           </div>
 
           <!-- 2. PINTAR JP -->
-          <div class="product-menu-item" data-product="pintar-jp" title="Klik untuk Pelajari PINTAR JP">
-            <span class="menu-pill-badge">Remunerasi</span>
+          <div class="product-menu-item eco-card" data-product="pintar-jp" title="Klik untuk Pelajari PINTAR JP">
+            <span class="menu-pill-badge badge-remunerasi">REMUNERASI</span>
             <div class="menu-icon-squircle">
-              <img src="assets/icons/pintar-jp.svg" alt="PINTAR JP" class="menu-icon-svg">
+              <img src="assets/icons/pintar-jp.svg" alt="PINTAR JP" class="menu-icon-svg" width="76" height="76">
             </div>
-            <h4 class="menu-title">PINTAR JP</h4>
-            <p class="menu-subtitle">Distribusi Insentif Jaspel & KPI</p>
+            <h3 class="menu-title">PINTAR JP</h3>
+            <p class="menu-subtitle">Distribusi Insentif Jaspel &amp; KPI</p>
+            <span class="eco-card-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
           </div>
 
-          <!-- 3. PINTAR MR (Updated badge to 'risiko' as requested) -->
-          <div class="product-menu-item" data-product="pintar-mr" title="Klik untuk Pelajari PINTAR MR">
-            <span class="menu-pill-badge">risiko</span>
+          <!-- 3. PINTAR MR -->
+          <div class="product-menu-item eco-card" data-product="pintar-mr" title="Klik untuk Pelajari PINTAR MR">
+            <span class="menu-pill-badge badge-risiko">RISIKO</span>
             <div class="menu-icon-squircle">
-              <img src="assets/icons/pintar-mr.svg" alt="PINTAR MR" class="menu-icon-svg">
+              <img src="assets/icons/pintar-mr.svg" alt="PINTAR MR" class="menu-icon-svg" width="76" height="76">
             </div>
-            <h4 class="menu-title">PINTAR MR</h4>
-            <p class="menu-subtitle">Manajemen Risiko & Renstra RS</p>
+            <h3 class="menu-title">PINTAR MR</h3>
+            <p class="menu-subtitle">Manajemen Risiko &amp; Renstra RS</p>
+            <span class="eco-card-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
           </div>
 
           <!-- 4. PINTAR PUAS -->
-          <div class="product-menu-item" data-product="pintar-puas" title="Klik untuk Pelajari PINTAR PUAS">
-            <span class="menu-pill-badge">SKM & PPID</span>
+          <div class="product-menu-item eco-card" data-product="pintar-puas" title="Klik untuk Pelajari PINTAR PUAS">
+            <span class="menu-pill-badge badge-survei">SURVEI</span>
             <div class="menu-icon-squircle">
-              <img src="assets/icons/pintar-puas.svg" alt="PINTAR PUAS" class="menu-icon-svg">
+              <img src="assets/icons/pintar-puas.svg" alt="PINTAR PUAS" class="menu-icon-svg" width="76" height="76">
             </div>
-            <h4 class="menu-title">PINTAR PUAS</h4>
-            <p class="menu-subtitle">Komplain & Survei Kepuasan RS</p>
+            <h3 class="menu-title">PINTAR PUAS</h3>
+            <p class="menu-subtitle">Komplain &amp; Survei Kepuasan</p>
+            <span class="eco-card-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
           </div>
 
           <!-- 5. PINTAR KLINIK -->
-          <div class="product-menu-item" data-product="pintar-klinik" title="Klik untuk Pelajari PINTAR KLINIK">
-            <span class="menu-pill-badge">Klinik & Pajak</span>
+          <div class="product-menu-item eco-card" data-product="pintar-klinik" title="Klik untuk Pelajari PINTAR KLINIK">
+            <span class="menu-pill-badge badge-klinik">KLINIK</span>
             <div class="menu-icon-squircle">
-              <img src="assets/icons/pintar-klinik.svg" alt="PINTAR KLINIK" class="menu-icon-svg">
+              <img src="assets/icons/pintar-klinik.svg" alt="PINTAR KLINIK" class="menu-icon-svg" width="76" height="76">
             </div>
-            <h4 class="menu-title">PINTAR KLINIK</h4>
-            <p class="menu-subtitle">Kasir, Stok, Lapkeu & Pajak</p>
+            <h3 class="menu-title">PINTAR KLINIK</h3>
+            <p class="menu-subtitle">Kasir, Stok, Laporan &amp; Pajak</p>
+            <span class="eco-card-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
           </div>
 
           <!-- 6. PINTAR MMPI2 -->
-          <div class="product-menu-item" data-product="pintar-mmpi-2" title="Klik untuk Pelajari PINTAR MMPI2">
-            <span class="menu-pill-badge">Psikotes MCU</span>
+          <div class="product-menu-item eco-card" data-product="pintar-mmpi-2" title="Klik untuk Pelajari PINTAR MMPI2">
+            <span class="menu-pill-badge badge-psikologi">PSIKOLOGI</span>
             <div class="menu-icon-squircle">
-              <img src="assets/icons/pintar-mmpi.svg" alt="PINTAR MMPI2" class="menu-icon-svg">
+              <img src="assets/icons/pintar-mmpi.svg" alt="PINTAR MMPI2" class="menu-icon-svg" width="76" height="76">
             </div>
-            <h4 class="menu-title">PINTAR MMPI2</h4>
+            <h3 class="menu-title">PINTAR MMPI2</h3>
             <p class="menu-subtitle">Psikotes MMPI-2 Realtime</p>
+            <span class="eco-card-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
           </div>
         </div>
-      </section>
+
+        <!-- Value Proposition & Trust Ribbon Bar -->
+        <div class="beranda-trust-ribbon">
+          <div class="trust-item">
+            <span class="trust-icon"><i class="fas fa-rocket"></i></span>
+            <div class="trust-text">
+              <strong>Akses Mudah</strong>
+              <span>Kapan Saja, Di Mana Saja</span>
+            </div>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-icon"><i class="fas fa-shield-alt"></i></span>
+            <div class="trust-text">
+              <strong>Aman &amp; Terpercaya</strong>
+              <span>Dengan Teknologi Terdepan</span>
+            </div>
+          </div>
+          <div class="trust-center-medallion">
+            <span class="trust-gold-medal"><i class="fas fa-award"></i></span>
+            <div class="trust-center-text">
+              <strong>Tingkatkan Kompetensi</strong>
+              <span>Raih Kinerja Terbaik</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon"><i class="fas fa-headset"></i></span>
+            <div class="trust-text">
+              <strong>Dukungan Profesional</strong>
+              <span>Untuk Anda</span>
+            </div>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-icon"><i class="fas fa-chart-line"></i></span>
+            <div class="trust-text">
+              <strong>Bersama Menuju</strong>
+              <span>Rumah Sakit Berkelas Dunia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Ribbon Wave Accent -->
+      <div class="eco-bottom-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 44" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 24 C320 42 640 10 960 22 C1180 30 1340 16 1440 6 L1440 44 L0 44 Z" fill="#F4F7FB"/>
+          <path d="M0 18 C360 36 700 4 1020 18 C1220 26 1350 14 1440 4 L1440 14 C1340 24 1200 34 990 26 C680 14 350 42 0 26 Z" fill="url(#waveBlueGrad)" opacity="0.22"/>
+          <path d="M740 30 C980 18 1220 10 1440 0 L1440 8 C1220 20 980 28 740 36 Z" fill="url(#waveGoldGrad)" opacity="0.55"/>
+        </svg>
+      </div>
+    </section>
+
+    <div class="container beranda-lower-content">
 
       <!-- 3D Executive Flip-Book Showcase (Poster & Infografis Interaktif) -->
       <section class="promo-carousel-section book-showcase-section">
         <div class="book-viewport-container">
-          <!-- The 3D Book Device / Foil -->
+          <!-- Bright Executive Showcase Card (Clean, No Header/Footer Inside) -->
           <div class="flipbook-wrapper" id="flipbook-wrapper">
-            <!-- Central Spine Binding Crease Shadow -->
-            <div class="flipbook-spine-crease"></div>
+            <!-- Subtle Ambient Sweeping Wave Accents -->
+            <div class="flipbook-ambient-wave" aria-hidden="true">
+              <svg viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="fbGoldWave" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#FF7A00" stop-opacity="0.9"/>
+                    <stop offset="50%" stop-color="#FFA800" stop-opacity="0.55"/>
+                    <stop offset="100%" stop-color="#FDE047" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="fbBlueWave" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#1D6CE0" stop-opacity="0.14"/>
+                    <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+                    <stop offset="100%" stop-color="#0A3F97" stop-opacity="0.22"/>
+                  </linearGradient>
+                </defs>
+                <path d="M0 78 C190 116 420 112 680 96 C920 82 1080 62 1200 42 L1200 120 L0 120 Z" fill="url(#fbBlueWave)"/>
+                <path d="M0 86 C135 112 260 118 410 112 L410 120 L0 120 Z" fill="url(#fbGoldWave)"/>
+              </svg>
+            </div>
 
             <!-- Flipbook Pages Deck -->
             <div class="flipbook-deck" id="flipbook-deck">
@@ -243,27 +465,27 @@
               <div class="flipbook-page active" data-page="0" data-title="PINTAR UC - Unit Cost RS">
                 <div class="book-page-grid">
                   <div class="book-page-info">
-                    <span class="book-tag-pill"><i class="fas fa-calculator text-warning"></i> HAKI No: 000831709</span>
-                    <h3 class="book-heading">Jangan Tunda Penyusunan Unit Cost Rumah Sakit!</h3>
-                    <p class="book-desc">Kenali biaya riil setiap tindakan medis dengan metode ABC Modifikasi. Kendalikan pemborosan BHP, cegah defisit klaim INA-CBGs, dan amankan akuntabilitas tarif fasyankes Anda.</p>
+                    <span class="book-tag-pill"><i class="fas fa-calculator"></i> HAKI No: 000831709</span>
+                    <h3 class="book-heading">Jangan Tunda Penyusunan <span class="book-kw-accent">Unit Cost</span> Rumah Sakit!</h3>
+                    <p class="book-desc">Kenali biaya riil setiap tindakan medis dengan metode <strong>ABC Modifikasi</strong>. Kendalikan pemborosan BHP, cegah defisit klaim INA-CBGs, dan amankan akuntabilitas tarif fasyankes Anda.</p>
                     <div class="book-highlights">
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Alokasi Biaya Riil Berbasis Cost Driver</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Integrasi Standar Clinical Pathway Tindakan</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Siap Uji Petik & Audit BPKP / Inspektorat</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Alokasi Biaya Riil Berbasis Cost Driver</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Integrasi Standar Clinical Pathway Tindakan</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Siap Uji Petik &amp; Audit BPKP / Inspektorat</span></div>
                     </div>
-                    <div class="book-actions mt-4">
-                      <a href="#pintar-uc" class="btn btn-warning" onclick="window.PintarKita.openProductLanding('pintar-uc');">
-                        <i class="fas fa-file-invoice-dollar"></i> Pelajari PINTAR UC
+                    <div class="book-actions">
+                      <a href="#pintar-uc" class="btn-book-primary" onclick="window.PintarKita.openProductLanding('pintar-uc');">
+                        <i class="fas fa-rocket"></i> <span>Pelajari PINTAR UC</span> <i class="fas fa-arrow-right"></i>
                       </a>
-                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20jadwalkan%20presentasi%20PINTAR%20UC." target="_blank" class="btn btn-success btn-chat-admin-cta">
-                        <i class="fab fa-whatsapp"></i> Chat Admin
+                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20jadwalkan%20presentasi%20PINTAR%20UC." target="_blank" class="btn-book-secondary">
+                        <i class="fab fa-whatsapp"></i> <span>Chat Admin</span>
                       </a>
                     </div>
                   </div>
-                  <div class="book-page-visual">
-                    <div class="book-poster-frame">
-                      <img src="assets/images/PINTAR UC.jpeg" alt="Poster PINTAR UC" class="book-poster-img" loading="lazy">
-                      <div class="book-page-turn-hint"><i class="fas fa-hand-pointer"></i> Klik / Geser Balik Halaman</div>
+                  <div class="book-page-visual is-landscape" style="--poster-bg: url('../assets/images/pintar-uc-info.jpg');">
+                    <div class="book-poster-frame" title="Klik untuk mengunduh poster HD">
+                      <img src="assets/images/pintar-uc-info.jpg" alt="Poster PINTAR UC" class="book-poster-img" loading="eager" decoding="async">
+                      <div class="book-page-turn-hint"><i class="fas fa-download"></i> Unduh Poster HD</div>
                     </div>
                   </div>
                 </div>
@@ -273,27 +495,27 @@
               <div class="flipbook-page" data-page="1" data-title="PINTAR JP - Remunerasi Jaspel & KPI">
                 <div class="book-page-grid">
                   <div class="book-page-info">
-                    <span class="book-tag-pill"><i class="fas fa-hand-holding-usd text-warning"></i> HAKI No: 001299375</span>
-                    <h3 class="book-heading">Distribusi Insentif Jasa Pelayanan Terintegrasi dengan KPI</h3>
-                    <p class="book-desc">Kemudahan, keadilan, dan akuntabilitas remunerasi tenaga kesehatan. Formula berkeadilan P1 (Kinerja Utama), P2 (Kinerja Tambahan), P3 (Perilaku), dan kepatuhan pajak PPh 21 TER PMK 168.</p>
+                    <span class="book-tag-pill"><i class="fas fa-hand-holding-usd"></i> HAKI No: 001299375</span>
+                    <h3 class="book-heading">Distribusi Insentif Jasa Pelayanan Terintegrasi dengan <span class="book-kw-accent">KPI</span></h3>
+                    <p class="book-desc">Kemudahan, keadilan, dan akuntabilitas remunerasi tenaga kesehatan. Formula berkeadilan <strong>P1, P2, P3</strong> serta kepatuhan pajak PPh 21 TER PMK 168 secara otomatis.</p>
                     <div class="book-highlights">
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Formula P1, P2, P3 Berkeadilan & Transparan</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Pajak PPh 21 TER PMK 168 & BPJS Otomatis</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Slip Jaspel Digital Personal ke Smartphone Nakes</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Formula P1, P2, P3 Berkeadilan &amp; Transparan</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Pajak PPh 21 TER PMK 168 &amp; BPJS Otomatis</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Slip Jaspel Digital Personal ke Smartphone Nakes</span></div>
                     </div>
-                    <div class="book-actions mt-4">
-                      <a href="#pintar-jp" class="btn btn-warning" onclick="window.PintarKita.openProductLanding('pintar-jp');">
-                        <i class="fas fa-hand-holding-usd"></i> Pelajari PINTAR JP
+                    <div class="book-actions">
+                      <a href="#pintar-jp" class="btn-book-primary" onclick="window.PintarKita.openProductLanding('pintar-jp');">
+                        <i class="fas fa-rocket"></i> <span>Pelajari PINTAR JP</span> <i class="fas fa-arrow-right"></i>
                       </a>
-                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20skema%20remunerasi%20PINTAR%20JP." target="_blank" class="btn btn-success btn-chat-admin-cta">
-                        <i class="fab fa-whatsapp"></i> Chat Admin
+                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20skema%20remunerasi%20PINTAR%20JP." target="_blank" class="btn-book-secondary">
+                        <i class="fab fa-whatsapp"></i> <span>Chat Admin</span>
                       </a>
                     </div>
                   </div>
-                  <div class="book-page-visual">
-                    <div class="book-poster-frame">
-                      <img src="assets/images/pintar-jp-info.jpg" alt="Poster PINTAR JP" class="book-poster-img" loading="lazy">
-                      <div class="book-page-turn-hint"><i class="fas fa-hand-pointer"></i> Klik / Geser Balik Halaman</div>
+                  <div class="book-page-visual is-landscape" style="--poster-bg: url('../assets/images/pintar-jp-info.jpg');">
+                    <div class="book-poster-frame" title="Klik untuk mengunduh poster HD">
+                      <img src="assets/images/pintar-jp-info.jpg" alt="Poster PINTAR JP" class="book-poster-img" loading="lazy" decoding="async">
+                      <div class="book-page-turn-hint"><i class="fas fa-download"></i> Unduh Poster HD</div>
                     </div>
                   </div>
                 </div>
@@ -303,27 +525,27 @@
               <div class="flipbook-page" data-page="2" data-title="PINTAR MR - Manajemen Risiko & Renstra">
                 <div class="book-page-grid">
                   <div class="book-page-info">
-                    <span class="book-tag-pill"><i class="fas fa-shield-alt text-warning"></i> HAKI No: 001299405</span>
-                    <h3 class="book-heading">Manajemen Risiko Terintegrasi Manajemen Strategi (Renstra)</h3>
-                    <p class="book-desc">Strategi tanpa risiko itu bunuh diri, risiko tanpa strategi itu mimpi! Petakan profil risiko klinis & non-klinis dalam matriks 5x5 heatmap interaktif selaras Kepmenkes 1354/2024.</p>
+                    <span class="book-tag-pill"><i class="fas fa-shield-alt"></i> HAKI No: 001299405</span>
+                    <h3 class="book-heading">Manajemen Risiko Terintegrasi <span class="book-kw-accent">Renstra RS</span></h3>
+                    <p class="book-desc">Strategi tanpa risiko itu bunuh diri, risiko tanpa strategi itu mimpi! Petakan profil risiko klinis &amp; non-klinis dalam <strong>matriks 5x5 heatmap</strong> interaktif selaras Kepmenkes 1354/2024.</p>
                     <div class="book-highlights">
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Kategori Risiko Klinis (HAIs, Medication Error) & Non-Klinis</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Heatmap Matriks Probabilitas & Dampak 5x5 Interaktif</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Cascading KPI & Strategic Map Selaras Akreditasi RS</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Kategori Risiko Klinis (HAIs, Medication Error) &amp; Non-Klinis</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Heatmap Matriks Probabilitas &amp; Dampak 5x5 Interaktif</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Cascading KPI &amp; Strategic Map Selaras Akreditasi RS</span></div>
                     </div>
-                    <div class="book-actions mt-4">
-                      <a href="#pintar-mr" class="btn btn-warning" onclick="window.PintarKita.openProductLanding('pintar-mr');">
-                        <i class="fas fa-shield-alt"></i> Pelajari PINTAR MR
+                    <div class="book-actions">
+                      <a href="#pintar-mr" class="btn-book-primary" onclick="window.PintarKita.openProductLanding('pintar-mr');">
+                        <i class="fas fa-rocket"></i> <span>Pelajari PINTAR MR</span> <i class="fas fa-arrow-right"></i>
                       </a>
-                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20PINTAR%20MR." target="_blank" class="btn btn-success btn-chat-admin-cta">
-                        <i class="fab fa-whatsapp"></i> Chat Admin
+                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20PINTAR%20MR." target="_blank" class="btn-book-secondary">
+                        <i class="fab fa-whatsapp"></i> <span>Chat Admin</span>
                       </a>
                     </div>
                   </div>
-                  <div class="book-page-visual">
-                    <div class="book-poster-frame">
-                      <img src="assets/images/pintar-mr-info.jpg" alt="Poster PINTAR MR" class="book-poster-img" loading="lazy">
-                      <div class="book-page-turn-hint"><i class="fas fa-hand-pointer"></i> Klik / Geser Balik Halaman</div>
+                  <div class="book-page-visual is-landscape" style="--poster-bg: url('../assets/images/pintar-mr-info.jpg');">
+                    <div class="book-poster-frame" title="Klik untuk mengunduh poster HD">
+                      <img src="assets/images/pintar-mr-info.jpg" alt="Poster PINTAR MR" class="book-poster-img" loading="lazy" decoding="async">
+                      <div class="book-page-turn-hint"><i class="fas fa-download"></i> Unduh Poster HD</div>
                     </div>
                   </div>
                 </div>
@@ -333,27 +555,27 @@
               <div class="flipbook-page" data-page="3" data-title="PINTAR PUAS - Survei Kepuasan & PPID">
                 <div class="book-page-grid">
                   <div class="book-page-info">
-                    <span class="book-tag-pill"><i class="fas fa-poll-h text-warning"></i> SKM PermenPAN-RB No. 14/2017</span>
-                    <h3 class="book-heading">Platform Terintegrasi Komplain, Survei Kepuasan Pasien & PPID</h3>
-                    <p class="book-desc">Satu aplikasi untuk menangani keluhan pasien secara cepat, survei kepuasan 9 unsur wajib, serta keterbukaan informasi publik (PPID) bebas maladministrasi Ombudsman.</p>
+                    <span class="book-tag-pill"><i class="fas fa-poll-h"></i> SKM PermenPAN-RB No. 14/2017</span>
+                    <h3 class="book-heading">Platform Komplain, <span class="book-kw-accent">Survei Kepuasan</span> &amp; PPID</h3>
+                    <p class="book-desc">Satu aplikasi untuk menangani keluhan pasien secara cepat, survei kepuasan <strong>9 unsur wajib</strong>, serta keterbukaan informasi publik (PPID) bebas maladministrasi Ombudsman.</p>
                     <div class="book-highlights">
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Tiket Aduan & SLA Respons Pasien Terpantau Direksi</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>9 Unsur Baku Survei Kepuasan Masyarakat (IKM)</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Mencegah Keluhan Pasien Viral di Media Sosial</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Tiket Aduan &amp; SLA Respons Pasien Terpantau Direksi</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>9 Unsur Baku Survei Kepuasan Masyarakat (IKM)</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Mencegah Keluhan Pasien Viral di Media Sosial</span></div>
                     </div>
-                    <div class="book-actions mt-4">
-                      <a href="#pintar-puas" class="btn btn-warning" onclick="window.PintarKita.openProductLanding('pintar-puas');">
-                        <i class="fas fa-poll-h"></i> Pelajari PINTAR PUAS
+                    <div class="book-actions">
+                      <a href="#pintar-puas" class="btn-book-primary" onclick="window.PintarKita.openProductLanding('pintar-puas');">
+                        <i class="fas fa-rocket"></i> <span>Pelajari PINTAR PUAS</span> <i class="fas fa-arrow-right"></i>
                       </a>
-                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20PINTAR%20PUAS." target="_blank" class="btn btn-success btn-chat-admin-cta">
-                        <i class="fab fa-whatsapp"></i> Chat Admin
+                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20PINTAR%20PUAS." target="_blank" class="btn-book-secondary">
+                        <i class="fab fa-whatsapp"></i> <span>Chat Admin</span>
                       </a>
                     </div>
                   </div>
-                  <div class="book-page-visual">
-                    <div class="book-poster-frame">
-                      <img src="assets/images/pintar-puas-info.jpg" alt="Poster PINTAR PUAS" class="book-poster-img" loading="lazy">
-                      <div class="book-page-turn-hint"><i class="fas fa-hand-pointer"></i> Klik / Geser Balik Halaman</div>
+                  <div class="book-page-visual is-landscape" style="--poster-bg: url('../assets/images/pintar-puas-info.jpg');">
+                    <div class="book-poster-frame" title="Klik untuk mengunduh poster HD">
+                      <img src="assets/images/pintar-puas-info.jpg" alt="Poster PINTAR PUAS" class="book-poster-img" loading="lazy" decoding="async">
+                      <div class="book-page-turn-hint"><i class="fas fa-download"></i> Unduh Poster HD</div>
                     </div>
                   </div>
                 </div>
@@ -361,29 +583,29 @@
 
               <!-- Page 5: PINTAR KLINIK -->
               <div class="flipbook-page" data-page="4" data-title="PINTAR KLINIK - SIM Klinik & Pajak">
-                <div class="book-page-grid">
+                <div class="book-page-grid portrait-layout">
                   <div class="book-page-info">
-                    <span class="book-tag-pill"><i class="fas fa-clinic-medical text-warning"></i> RME SATUSEHAT & PMK 168</span>
-                    <h3 class="book-heading">SIM Klinik Terpadu: Kasir POS, Gudang Obat, Lapkeu & Pajak</h3>
-                    <p class="book-desc">Solusi all-in-one klinik pratama dan utama. Kelola pendaftaran, antrean, rekam medis elektronik terhubung SATUSEHAT, stok farmasi akurat, hingga laporan keuangan akuntansi.</p>
+                    <span class="book-tag-pill"><i class="fas fa-clinic-medical"></i> RME SATUSEHAT &amp; PMK 168</span>
+                    <h3 class="book-heading">SIM Klinik Terpadu: Kasir POS, Obat, Lapkeu &amp; <span class="book-kw-accent">Pajak</span></h3>
+                    <p class="book-desc">Solusi all-in-one klinik pratama dan utama. Kelola pendaftaran, antrean, <strong>RME terhubung SATUSEHAT</strong>, stok farmasi akurat, hingga laporan keuangan akuntansi.</p>
                     <div class="book-highlights">
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Kasir POS & Struk Billing Cetak Thermal</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Kartu Stok Farmasi Otomatis & Peringatan Kadaluwarsa</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Laporan Keuangan Laba Rugi & PPh 21 TER Dokter</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Kasir POS &amp; Struk Billing Cetak Thermal</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Kartu Stok Farmasi Otomatis &amp; Peringatan Kadaluwarsa</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Laporan Keuangan Laba Rugi &amp; PPh 21 TER Dokter</span></div>
                     </div>
-                    <div class="book-actions mt-4">
-                      <a href="#pintar-klinik" class="btn btn-warning" onclick="window.PintarKita.openProductLanding('pintar-klinik');">
-                        <i class="fas fa-clinic-medical"></i> Pelajari PINTAR KLINIK
+                    <div class="book-actions">
+                      <a href="#pintar-klinik" class="btn-book-primary" onclick="window.PintarKita.openProductLanding('pintar-klinik');">
+                        <i class="fas fa-rocket"></i> <span>Pelajari PINTAR KLINIK</span> <i class="fas fa-arrow-right"></i>
                       </a>
-                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20PINTAR%20KLINIK." target="_blank" class="btn btn-success btn-chat-admin-cta">
-                        <i class="fab fa-whatsapp"></i> Chat Admin
+                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20PINTAR%20KLINIK." target="_blank" class="btn-book-secondary">
+                        <i class="fab fa-whatsapp"></i> <span>Chat Admin</span>
                       </a>
                     </div>
                   </div>
-                  <div class="book-page-visual">
-                    <div class="book-poster-frame">
-                      <img src="assets/images/PINTAR KLINIK.jpg" alt="Poster PINTAR KLINIK" class="book-poster-img" loading="lazy">
-                      <div class="book-page-turn-hint"><i class="fas fa-hand-pointer"></i> Klik / Geser Balik Halaman</div>
+                  <div class="book-page-visual is-portrait" style="--poster-bg: url('../assets/images/PINTAR KLINIK.jpg');">
+                    <div class="book-poster-frame" title="Klik untuk mengunduh poster HD">
+                      <img src="assets/images/PINTAR KLINIK.jpg" alt="Poster PINTAR KLINIK" class="book-poster-img" loading="lazy" decoding="async">
+                      <div class="book-page-turn-hint"><i class="fas fa-download"></i> Unduh Poster HD</div>
                     </div>
                   </div>
                 </div>
@@ -391,29 +613,29 @@
 
               <!-- Page 6: PINTAR MMPI2 -->
               <div class="flipbook-page" data-page="5" data-title="PINTAR MMPI2 - Psikotes Realtime RS">
-                <div class="book-page-grid">
+                <div class="book-page-grid portrait-layout">
                   <div class="book-page-info">
-                    <span class="book-tag-pill"><i class="fas fa-brain text-warning"></i> 567 Soal Baku Internasional</span>
-                    <h3 class="book-heading">Komputerisasi Psikotes MMPI-2 Digital & Skoring Realtime</h3>
-                    <p class="book-desc">Pangkas waktu skoring MMPI-2 dari berhari-hari menjadi hitungan detik. Visualisasi kurva profil kepribadian T-Score baku, skala validitas L, F, K, dan laporan naratif siap ditinjau Psikiater.</p>
+                    <span class="book-tag-pill"><i class="fas fa-brain"></i> 567 Soal Baku Internasional</span>
+                    <h3 class="book-heading">Komputerisasi Psikotes <span class="book-kw-accent">MMPI-2</span> Digital &amp; Realtime</h3>
+                    <p class="book-desc">Pangkas waktu skoring MMPI-2 dari berhari-hari menjadi hitungan detik. Visualisasi kurva profil kepribadian <strong>T-Score baku</strong>, skala validitas L, F, K, siap ditinjau Psikiater.</p>
                     <div class="book-highlights">
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Skoring Instan Real-time Begitu Ujian Selesai</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Deteksi Kejujuran (Skala L, F, K, VRIN, TRIN)</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Siap Ujian Massal MCU CPNS, Caleg & Direksi</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Skoring Instan Real-time Begitu Ujian Selesai</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Deteksi Kejujuran (Skala L, F, K, VRIN, TRIN)</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Siap Ujian Massal MCU CPNS, Caleg &amp; Direksi</span></div>
                     </div>
-                    <div class="book-actions mt-4">
-                      <a href="#pintar-mmpi2" class="btn btn-warning" onclick="window.PintarKita.openProductLanding('pintar-mmpi-2');">
-                        <i class="fas fa-brain"></i> Pelajari PINTAR MMPI2
+                    <div class="book-actions">
+                      <a href="#pintar-mmpi2" class="btn-book-primary" onclick="window.PintarKita.openProductLanding('pintar-mmpi-2');">
+                        <i class="fas fa-rocket"></i> <span>Pelajari PINTAR MMPI2</span> <i class="fas fa-arrow-right"></i>
                       </a>
-                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20PINTAR%20MMPI2." target="_blank" class="btn btn-success btn-chat-admin-cta">
-                        <i class="fab fa-whatsapp"></i> Chat Admin
+                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20PINTAR%20MMPI2." target="_blank" class="btn-book-secondary">
+                        <i class="fab fa-whatsapp"></i> <span>Chat Admin</span>
                       </a>
                     </div>
                   </div>
-                  <div class="book-page-visual">
-                    <div class="book-poster-frame">
-                      <img src="assets/images/PINTAR MMPI2.jpg" alt="Poster PINTAR MMPI2" class="book-poster-img" loading="lazy">
-                      <div class="book-page-turn-hint"><i class="fas fa-hand-pointer"></i> Klik / Geser Balik Halaman</div>
+                  <div class="book-page-visual is-portrait" style="--poster-bg: url('../assets/images/PINTAR MMPI2.jpg');">
+                    <div class="book-poster-frame" title="Klik untuk mengunduh poster HD">
+                      <img src="assets/images/PINTAR MMPI2.jpg" alt="Poster PINTAR MMPI2" class="book-poster-img" loading="lazy" decoding="async">
+                      <div class="book-page-turn-hint"><i class="fas fa-download"></i> Unduh Poster HD</div>
                     </div>
                   </div>
                 </div>
@@ -421,29 +643,29 @@
 
               <!-- Page 7: MANAJEMEN KEUANGAN BLUD -->
               <div class="flipbook-page" data-page="6" data-title="MANAJEMEN KEUANGAN - Tata Kelola BLUD">
-                <div class="book-page-grid">
+                <div class="book-page-grid portrait-layout">
                   <div class="book-page-info">
-                    <span class="book-tag-pill"><i class="fas fa-file-invoice-dollar text-warning"></i> Pedoman BLUD Permendagri 79/2018</span>
-                    <h3 class="book-heading">Tata Kelola Keuangan Rumah Sakit: RBA, Kas & Akuntabilitas</h3>
-                    <p class="book-desc">Penguatan fleksibilitas pengelolaan keuangan BLUD RSUD. Panduan penyusunan Rencana Bisnis dan Anggaran (RBA), penatausahaan kas tertib, serta penyusunan laporan keuangan akuntabel siap audit.</p>
+                    <span class="book-tag-pill"><i class="fas fa-file-invoice-dollar"></i> Pedoman BLUD Permendagri 79/2018</span>
+                    <h3 class="book-heading">Tata Kelola <span class="book-kw-accent">Keuangan BLUD</span>: RBA, Kas &amp; Audit</h3>
+                    <p class="book-desc">Penguatan fleksibilitas pengelolaan keuangan BLUD RSUD. Panduan penyusunan <strong>RBA berbasis kinerja</strong>, penatausahaan kas tertib, serta laporan keuangan akuntabel siap audit.</p>
                     <div class="book-highlights">
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Penyusunan RBA BLUD Berbasis Kinerja & Standar Biaya</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Penatausahaan Belanja Operasional & Pengadaan Farmasi</span></div>
-                      <div class="b-highlight-item"><i class="fas fa-check-circle text-success"></i> <span>Laporan Keuangan SAK & SAP Bebas Temuan BPK / Inspektorat</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Penyusunan RBA BLUD Berbasis Kinerja &amp; Standar Biaya</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Penatausahaan Belanja Operasional &amp; Pengadaan Farmasi</span></div>
+                      <div class="b-highlight-item"><i class="fas fa-check-circle"></i> <span>Laporan Keuangan SAK &amp; SAP Bebas Temuan BPK / Inspektorat</span></div>
                     </div>
-                    <div class="book-actions mt-4">
-                      <a href="#artikel" class="btn btn-warning" onclick="window.PintarKita.switchView('artikel');">
-                        <i class="fas fa-book-reader"></i> Baca Berita Manajemen RS
+                    <div class="book-actions">
+                      <a href="#artikel" class="btn-book-primary" onclick="window.PintarKita.switchView('artikel');">
+                        <i class="fas fa-book-reader"></i> <span>Baca Berita Manajemen RS</span> <i class="fas fa-arrow-right"></i>
                       </a>
-                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20tata%20kelola%20keuangan%20BLUD." target="_blank" class="btn btn-success btn-chat-admin-cta">
-                        <i class="fab fa-whatsapp"></i> Chat Admin
+                      <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20konsultasi%20tata%20kelola%20keuangan%20BLUD." target="_blank" class="btn-book-secondary">
+                        <i class="fab fa-whatsapp"></i> <span>Chat Admin</span>
                       </a>
                     </div>
                   </div>
-                  <div class="book-page-visual">
-                    <div class="book-poster-frame">
-                      <img src="assets/images/Manajemen keuangan BLUD.jpg" alt="Poster Manajemen Keuangan BLUD" class="book-poster-img" loading="lazy">
-                      <div class="book-page-turn-hint"><i class="fas fa-hand-pointer"></i> Klik / Geser Balik Halaman</div>
+                  <div class="book-page-visual is-portrait" style="--poster-bg: url('../assets/images/Manajemen keuangan BLUD.jpg');">
+                    <div class="book-poster-frame" title="Klik untuk mengunduh poster HD">
+                      <img src="assets/images/Manajemen keuangan BLUD.jpg" alt="Poster Manajemen Keuangan BLUD" class="book-poster-img" loading="lazy" decoding="async">
+                      <div class="book-page-turn-hint"><i class="fas fa-download"></i> Unduh Poster HD</div>
                     </div>
                   </div>
                 </div>
@@ -457,19 +679,6 @@
             <button class="book-flip-nav book-flip-next" id="book-nav-next" title="Buka Halaman Berikutnya" aria-label="Berikutnya">
               <i class="fas fa-chevron-right"></i>
             </button>
-          </div>
-
-          <!-- Bottom Navigation Tabs (Chapter Pills) -->
-          <div class="book-chapter-pills-wrap">
-            <div class="book-chapter-pills" id="book-chapter-pills">
-              <button class="book-pill-btn active" data-idx="0">1. PINTAR UC</button>
-              <button class="book-pill-btn" data-idx="1">2. PINTAR JP</button>
-              <button class="book-pill-btn" data-idx="2">3. PINTAR MR</button>
-              <button class="book-pill-btn" data-idx="3">4. PINTAR PUAS</button>
-              <button class="book-pill-btn" data-idx="4">5. PINTAR KLINIK</button>
-              <button class="book-pill-btn" data-idx="5">6. PINTAR MMPI2</button>
-              <button class="book-pill-btn" data-idx="6">7. Keuangan BLUD</button>
-            </div>
           </div>
         </div>
       </section>
@@ -510,48 +719,136 @@
        SPA VIEW 2: PELATIHAN (LMS - EXCLUSIVELY RS & FASYANKES MANAGEMENT)
        ======================================================================== -->
   <section id="view-pelatihan" class="view-container">
-    <div class="container">
-      
-      <!-- LMS Executive Header -->
-      <div class="lms-hero-banner elegant-header mb-4">
-        <div class="text-center py-3">
-          <h2 class="section-heading-navy m-0"><i class="fas fa-graduation-cap text-primary mr-2"></i> PELATIHAN & BIMTEK PROFESIONAL</h2>
+    <div class="pelatihan-lp-root">
+
+      <!-- 1. FULL-BLEED EXECUTIVE E-LEARNING HERO -->
+      <div class="pelatihan-hero-band">
+        <div class="pelatihan-hero-bg" aria-hidden="true">
+          <img src="assets/images/pelatihan-hero-speaker.jpg" alt="" class="pelatihan-hero-img" loading="eager" decoding="async">
+          <div class="pelatihan-hero-scrim"></div>
+        </div>
+
+        <div class="container pelatihan-hero-container">
+          <div class="pelatihan-hero-content">
+            <div class="pel-pill-badge">
+              <span class="pel-pill-icon"><i class="fas fa-graduation-cap"></i></span>
+              <span>Pelatihan &amp; Bimtek Profesional Rumah Sakit</span>
+            </div>
+
+            <h1 class="pel-hero-h1">
+              <span>Pelatihan Berkualitas,</span>
+              <span>Untuk Rumah Sakit</span>
+              <span>yang <span class="pel-script-orange">Lebih Unggul</span></span>
+            </h1>
+
+            <p class="pel-hero-lead">
+              Akses berbagai pelatihan dan bimbingan teknis manajemen rumah sakit secara online, mudah, dan terpercaya di <strong>PINTARKITA</strong>.
+            </p>
+
+            <!-- Live Course Search Pill Bar -->
+            <div class="pel-search-bar">
+              <i class="fas fa-search pel-search-icon"></i>
+              <input type="text" id="lms-search-input" class="pel-search-input" placeholder="Cari pelatihan yang Anda butuhkan (Unit Cost, Jaspel, Risiko, MMPI-2)..." autocomplete="off">
+              <button type="button" id="lms-search-btn" class="pel-search-btn">
+                <i class="fas fa-search"></i> <span>Cari</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile-only dedicated hero visual -->
+          <div class="pel-hero-mobile-visual">
+            <img src="assets/images/pelatihan-hero-speaker.jpg" alt="Pelatihan & Bimtek Profesional Rumah Sakit PINTARKITA" class="pel-mobile-img" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <!-- Subtle Bottom Sweeping Light Wave -->
+        <div class="pel-hero-wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 84" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 44 C360 88 920 74 1440 16 L1440 84 L0 84 Z" fill="#F2F7FE"/>
+            <path d="M0 32 C380 80 940 66 1440 8 L1440 22 C940 76 380 86 0 42 Z" fill="#1D6CE0" opacity="0.24"/>
+          </svg>
         </div>
       </div>
 
-      <!-- Category Filter Pills (Exclusively RS & Fasyankes) -->
-      <div class="lms-filter-strip">
-        <button class="lms-cat-pill active" data-cat="Semua Pelatihan">Semua Pelatihan RS</button>
-        <button class="lms-cat-pill" data-cat="Unit Cost & Tarif RS">Unit Cost & Tarif RS</button>
-        <button class="lms-cat-pill" data-cat="Remunerasi Jaspel & KPI">Remunerasi Jaspel & KPI</button>
-        <button class="lms-cat-pill" data-cat="Manajemen Risiko & Renstra">Manajemen Risiko & Renstra</button>
-        <button class="lms-cat-pill" data-cat="Manajemen Komplain & Mutu">Manajemen Komplain & Mutu</button>
-        <button class="lms-cat-pill" data-cat="SIM Klinik, RME & Pajak">SIM Klinik & Pajak</button>
-        <button class="lms-cat-pill" data-cat="Psikotes MMPI-2 RS">Psikotes MMPI-2 RS</button>
+      <!-- 2. COURSE CATALOG -->
+      <div class="pelatihan-catalog-band">
+        <div class="container">
+          <!-- LMS Course Grid -->
+          <div class="grid-3 pel-course-grid" id="lms-course-grid">
+            <!-- Rendered via lms.js -->
+          </div>
+        </div>
       </div>
 
-      <!-- LMS Course Grid -->
-      <div class="grid-3" id="lms-course-grid">
-        <!-- Rendered via lms.js -->
-      </div>
+      <!-- 3. MANFAAT UTAMA & VISUAL PROFESI RUMAH SAKIT -->
+      <div class="pelatihan-benefits-band">
+        <div class="container pel-benefits-grid">
+          <div class="pel-benefits-left">
+            <span class="pel-benefit-pill"><i class="fas fa-star"></i> Manfaat Utama</span>
+            <h2 class="pel-benefits-h2">Pelatihan di PINTARKITA<br>Memberikan Banyak Keunggulan</h2>
 
-      <!-- LMS Features Overview Box (Hospital Focused Only) -->
-      <div class="glass-panel p-4 mt-4">
-        <div class="grid-2 align-items-center">
-          <div>
-            <span class="subtitle-tag">Peningkatan Kapasitas SDM Rumah Sakit</span>
-            <h3>Fitur Komprehensif LMS Diklat Fasyankes</h3>
-            <ul class="compare-list mt-3">
-              <li><i class="fas fa-video text-primary"></i> <strong>Modul Video Paparan Ahli:</strong> Bimbingan teknis interaktif dari narasumber praktisi rumah sakit dan konsultan berpengalaman.</li>
-              <li><i class="fas fa-file-pdf text-danger"></i> <strong>Buku Kerja & Regulasi PDF:</strong> Format regulasi resmi, draf SK Direktur, lembar kerja unit cost, dan tabel tarif siap pakai.</li>
-              <li><i class="fas fa-clipboard-check text-warning"></i> <strong>Kuis Sertifikasi Kompetensi:</strong> Ujian pemahaman manajemen rumah sakit dengan evaluasi dan skor instan.</li>
-              <li><i class="fas fa-file-excel text-success"></i> <strong>Ekspor Rekap Laporan ke Excel:</strong> Unduh seluruh data partisipasi dan nilai pegawai rumah sakit dalam format Excel (.csv).</li>
-              <li><i class="fas fa-award text-accent"></i> <strong>Sertifikat Digital Terakreditasi:</strong> Sertifikat resmi PT. Akademi Profesional Indonesia ber-QR Code untuk kelengkapan SKP dan rekam jejak nakes.</li>
-            </ul>
+            <div class="pel-benefits-4grid">
+              <div class="pel-b-card">
+                <span class="pel-b-icon pel-b-gold"><i class="fas fa-trophy"></i></span>
+                <h4>Materi Berkualitas &amp; Terpercaya</h4>
+                <p>Modul video paparan ahli praktisi RS &amp; buku kerja regulasi PDF siap pakai.</p>
+              </div>
+              <div class="pel-b-card">
+                <span class="pel-b-icon pel-b-blue"><i class="fas fa-clock"></i></span>
+                <h4>Akses Mudah Kapan Saja</h4>
+                <p>Belajar fleksibel melalui web &amp; mobile sesuai jadwal dinas tenaga kesehatan.</p>
+              </div>
+              <div class="pel-b-card">
+                <span class="pel-b-icon pel-b-teal"><i class="fas fa-certificate"></i></span>
+                <h4>Sertifikat Resmi Ber-QR</h4>
+                <p>Kuis kompetensi instan, ekspor rekap Excel &amp; sertifikat resmi PT. AKAPRO.</p>
+              </div>
+              <div class="pel-b-card">
+                <span class="pel-b-icon pel-b-indigo"><i class="fas fa-headset"></i></span>
+                <h4>Dukungan Profesional</h4>
+                <p>Pendampingan langsung tim konsultan manajemen rumah sakit berpengalaman.</p>
+              </div>
+            </div>
           </div>
-          <div class="text-center">
-            <img src="assets/images/lms-3d.jpg" alt="Diklat Rumah Sakit" class="rounded-lg shadow-md" style="max-height: 280px; margin: 0 auto; border-radius: 20px;">
+
+          <div class="pel-benefits-right">
+            <div class="pel-profesi-visual-wrap">
+              <div class="pel-profesi-script" aria-hidden="true">
+                <span>Bersama, Membangun</span>
+                <span>Rumah Sakit Indonesia</span>
+                <span class="pel-script-orange-sm">Lebih Baik!</span>
+              </div>
+              <img src="assets/images/pelatihan-profesi-rs.jpg" alt="Tim Profesi Rumah Sakit: Dokter, Perawat, Analis Laboratorium, Radiologi, Akuntan, dan Customer Service" class="pel-profesi-img" loading="lazy" decoding="async">
+              <div class="pel-profesi-tags">
+                <span><i class="fas fa-user-md"></i> Dokter</span>
+                <span><i class="fas fa-user-nurse"></i> Perawat</span>
+                <span><i class="fas fa-flask"></i> Laborat</span>
+                <span><i class="fas fa-x-ray"></i> Radiologi</span>
+                <span><i class="fas fa-calculator"></i> Akuntan</span>
+                <span><i class="fas fa-headset"></i> Customer Service</span>
+              </div>
+            </div>
           </div>
+        </div>
+
+        <!-- Sweeping Royal-Blue & Golden-Orange Bottom Wave -->
+        <div class="pel-bottom-wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="pelWaveBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0A3588"/>
+                <stop offset="50%" stop-color="#1360D8"/>
+                <stop offset="100%" stop-color="#0A2E7A"/>
+              </linearGradient>
+              <linearGradient id="pelWaveGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF7A00"/>
+                <stop offset="55%" stop-color="#FFA800"/>
+                <stop offset="100%" stop-color="#FDE047"/>
+              </linearGradient>
+            </defs>
+            <path d="M520 58 C880 78 1180 42 1440 4 L1440 48 C1180 78 860 88 520 72 Z" fill="url(#pelWaveGold)"/>
+            <path d="M0 32 C340 86 820 82 1440 24 L1440 90 L0 90 Z" fill="url(#pelWaveBlue)"/>
+          </svg>
         </div>
       </div>
 
@@ -559,19 +856,114 @@
   </section>
 
   <!-- ========================================================================
+       SPA SUB-VIEW 2B: PELATIHAN DETAIL (FULL-PAGE EXECUTIVE LMS PLAYER)
+       ======================================================================== -->
+  <section id="view-pelatihan-detail" class="view-container">
+    <!-- Rendered dynamically via lms.js openCoursePlayer() -->
+  </section>
+
+  <!-- ========================================================================
        SPA VIEW 3: ARTIKEL & REGULASI RUMAH SAKIT
        ======================================================================== -->
   <section id="view-artikel" class="view-container">
-    <div class="container">
-      <div class="section-title-wrap text-center artikel-header-wrap">
-        <h2 class="section-heading-navy font-bold mb-3"><i class="fas fa-newspaper text-primary mr-2"></i> Berita Manajemen Rumah Sakit</h2>
-        <p class="artikel-header-desc">Kupas tuntas dinamika regulasi kesehatan nasional, strategi kendali tarif BLUD, sistem remunerasi nakes, dan transformasi digital tata kelola rumah sakit modern di Indonesia.</p>
+    <div class="artikel-lp-root">
+
+      <!-- 1. FULL-BLEED EDITORIAL HERO BANNER -->
+      <div class="artikel-hero-band">
+        <div class="artikel-hero-bg" aria-hidden="true">
+          <img src="assets/images/pintar-uc-hero-doctor.jpg" alt="" class="artikel-hero-img" loading="eager" decoding="async">
+          <div class="artikel-hero-scrim"></div>
+        </div>
+
+        <div class="container artikel-hero-container">
+          <div class="artikel-hero-content">
+            <div class="art-pill-badge">
+              <span class="art-pill-icon"><i class="fas fa-trophy"></i></span>
+              <span>Pusat Kajian &amp; Pengembangan Kompetensi RS</span>
+            </div>
+
+            <h1 class="art-hero-h1">
+              <span>Berita Manajemen</span>
+              <span class="art-h1-accent">Rumah Sakit</span>
+            </h1>
+
+            <p class="art-hero-lead">
+              Kupas tuntas dinamika regulasi kesehatan nasional, strategi kendali tarif BLUD, sistem remunerasi nakes, dan transformasi digital tata kelola rumah sakit modern di Indonesia.
+            </p>
+
+            <a href="#articles-list-anchor" class="art-btn-orange" id="btn-jelajahi-berita">
+              <span>Jelajahi Berita Lainnya</span> <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Mobile-only dedicated hero visual -->
+          <div class="art-hero-mobile-visual">
+            <img src="assets/images/pintar-uc-hero-doctor.jpg" alt="Berita Manajemen Rumah Sakit PINTARKITA" class="art-mobile-img" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <!-- Sweeping Blue & Golden-Orange Wave -->
+        <div class="art-hero-wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 104" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="artWaveBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0A3588"/>
+                <stop offset="50%" stop-color="#1360D8"/>
+                <stop offset="100%" stop-color="#0A2E7A"/>
+              </linearGradient>
+              <linearGradient id="artWaveGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF7A00" stop-opacity="0"/>
+                <stop offset="55%" stop-color="#FF9500"/>
+                <stop offset="100%" stop-color="#FDE047"/>
+              </linearGradient>
+            </defs>
+            <path d="M520 68 C880 58 1180 32 1440 0 L1440 50 C1180 74 860 88 520 82 Z" fill="url(#artWaveGold)"/>
+            <path d="M0 14 C320 88 760 84 1440 18 L1440 104 L0 104 Z" fill="url(#artWaveBlue)"/>
+            <path d="M0 54 C360 102 820 94 1440 40 L1440 104 L0 104 Z" fill="#F2F7FE"/>
+          </svg>
+        </div>
       </div>
 
-      <!-- Articles Grid -->
-      <div class="grid-3" id="articles-grid">
-        <!-- Injected via app.js -->
+      <!-- 2. EDITORIAL ARTICLES GRID -->
+      <div class="artikel-list-band" id="articles-list-anchor">
+        <div class="container">
+          <div class="art-section-head">
+            <div class="art-head-icon-line">
+              <span></span>
+              <i class="far fa-newspaper"></i>
+              <span></span>
+            </div>
+            <h2>Berita Manajemen Rumah Sakit</h2>
+            <p>Kupas tuntas dinamika regulasi kesehatan nasional, strategi kendali tarif BLUD, sistem remunerasi nakes, dan transformasi digital tata kelola rumah sakit modern di Indonesia.</p>
+          </div>
+
+          <!-- Articles Grid -->
+          <div class="grid-3 art-cards-grid" id="articles-grid">
+            <!-- Injected via app.js -->
+          </div>
+        </div>
       </div>
+
+      <!-- 3. BOTTOM ATMOSPHERIC CALLOUT BAND -->
+      <div class="artikel-bottom-band">
+        <div class="container art-bottom-inner">
+          <div class="art-bottom-script">
+            <span>Informasi Terpercaya</span>
+            <span>untuk Rumah Sakit</span>
+            <span class="art-script-blue">yang Lebih Baik</span>
+            <svg class="art-script-curve" viewBox="0 0 220 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 14 C68 3, 152 2, 214 10" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="art-bottom-wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 82" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M560 56 C900 74 1200 38 1440 2 L1440 44 C1200 74 900 84 560 68 Z" fill="url(#artWaveGold)"/>
+            <path d="M0 30 C340 80 820 76 1440 20 L1440 82 L0 82 Z" fill="url(#artWaveBlue)"/>
+          </svg>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -579,220 +971,255 @@
        SPA VIEW 4: PROFIL PERUSAHAAN (PT. AKADEMI PROFESIONAL INDONESIA)
        ======================================================================== -->
   <section id="view-profil" class="view-container">
-    <div class="container">
-      
-      <!-- Company Official Header Card -->
-      <div class="glass-panel p-4 my-4">
-        <div class="grid-2 align-items-center">
-          <div>
-            <span class="subtitle-tag">Profil Perusahaan</span>
-            <h2>PT. AKADEMI PROFESIONAL INDONESIA</h2>
-            <h5 class="text-primary font-bold">AKAPRO • Pengembang Platform PINTARKITA</h5>
-            <p class="mt-2 text-dark"><strong>PT. Akademi Profesional Indonesia (AKAPRO)</strong> merupakan perusahaan profesional yang bergerak di bidang pengembangan sumber daya manusia (SDM), konsultasi manajemen, sertifikasi kompetensi, serta penyediaan solusi teknologi digital berbasis web-based dan mobile terintegrasi.</p>
-            <p class="text-muted">Perusahaan hadir sebagai mitra strategis bagi instansi pemerintah, rumah sakit (BLUD/RSUD/RS Swasta), BUMN, sektor korporasi, maupun pelaku usaha dalam meningkatkan kapasitas organisasi melalui pendekatan terpadu yang memadukan kompetensi SDM dengan inovasi teknologi informasi modern.</p>
-            
-            <div class="slogan-box p-3 glass-inset mt-3">
-              <strong class="text-dark"><i class="fas fa-hand-holding-heart text-danger"></i> Janji Layanan AKAPRO:</strong>
-              <p class="mb-0 mt-1"><em>"Profesional dalam kompetensi, terukur dalam proses, transparan dalam tata kelola, berkelanjutan dalam kemitraan."</em></p>
-            </div>
-          </div>
-          <div class="text-center p-3">
-            <div class="profile-brand-duo-card glass-panel text-center">
-              <!-- Logo Resmi PT. AKAPRO (Enlarged & Prominent) -->
-              <div class="logo-pt-wrap mb-3">
-                <img src="assets/images/logo pt akademi profesional indonesia.jpeg" alt="Logo PT. Akademi Profesional Indonesia" class="profile-logo-pt-img">
-              </div>
-              
-              <div class="brand-duo-divider d-flex align-items-center justify-content-center gap-2 mb-3 text-muted">
-                <span class="divider-line"></span>
-                <span class="text-primary font-semibold"><i class="fas fa-shield-alt"></i> Pengembang Resmi</span>
-                <span class="divider-line"></span>
-              </div>
+    <div class="profil-lp-root">
 
-              <!-- Logo PINTARKITA (Harmoniously Balanced) -->
-              <div class="logo-pintar-wrap">
-                <img src="assets/icons/pintarkita-main.svg" alt="PINTARKITA Fresh Logo" class="profile-logo-pintar-img">
-              </div>
+      <!-- 1. FULL-BLEED CORPORATE HERO BANNER (Clean Unobstructed Architecture Visual) -->
+      <div class="profil-hero-band">
+        <div class="profil-hero-bg-wrap" aria-hidden="true">
+          <img src="assets/images/profil-hero-building.jpg" alt="" class="profil-hero-bg-img" loading="eager" decoding="async">
+          <div class="profil-hero-scrim"></div>
+        </div>
 
-              <div class="mt-3">
-                <span class="badge badge-light-blue font-bold px-3 py-1">
-                  <i class="fas fa-check-circle text-primary"></i> Platform Solusi Manajemen RS & Fasyankes
-                </span>
-              </div>
-            </div>
-            <small class="d-block text-muted mt-2">PINTARKITA adalah platform layanan resmi dari PT. AKAPRO</small>
-          </div>
-        </div>
-      </div>
+        <div class="container profil-hero-inner">
+          <div class="profil-hero-left">
+            <span class="profil-eyebrow-pill"><i class="fas fa-star"></i> PROFIL PERUSAHAAN</span>
+            <h1 class="profil-hero-h1">PT. AKADEMI<br>PROFESIONAL<br>INDONESIA</h1>
+            <p class="profil-hero-sub-italic">AKAPRO &bull; Pengembang Platform PINTARKITA</p>
 
-      <!-- Visi & Misi Perusahaan (PDF Page 2) -->
-      <div class="grid-2 mb-4">
-        <div class="glass-panel p-4">
-          <div class="feature-icon-wrap"><i class="fas fa-eye"></i></div>
-          <h4>VISI PERUSAHAAN</h4>
-          <p>“Menjadi institusi profesional terdepan yang mempersiapkan talenta Indonesia dalam menghadapi era ekonomi digital melalui penyelenggaraan pembelajaran berkualitas, inovasi teknologi, serta kolaborasi strategis yang berkelanjutan.”</p>
-        </div>
-        <div class="glass-panel p-4">
-          <div class="feature-icon-wrap"><i class="fas fa-bullseye"></i></div>
-          <h4>MISI PERUSAHAAN</h4>
-          <ul class="compare-list">
-            <li><i class="fas fa-check text-primary"></i> Menyelenggarakan program pelatihan dan bimbingan teknis yang berstandar tinggi serta relevan dengan perkembangan industri dan regulasi nasional.</li>
-            <li><i class="fas fa-check text-primary"></i> Mengembangkan solusi teknologi berbasis web dan mobile yang terintegrasi guna mendukung digitalisasi proses bisnis organisasi.</li>
-            <li><i class="fas fa-check text-primary"></i> Mendorong penerapan tata kelola yang transparan, akuntabel, dan berorientasi pada peningkatan kinerja.</li>
-            <li><i class="fas fa-check text-primary"></i> Membangun budaya transformasi digital di berbagai sektor melalui inovasi yang berkelanjutan.</li>
-          </ul>
-        </div>
-      </div>
+            <p class="profil-hero-desc">
+              <strong>PT. Akademi Profesional Indonesia (AKAPRO)</strong> merupakan perusahaan profesional yang bergerak di bidang pengembangan sumber daya manusia (SDM), konsultasi manajemen, sertifikasi kompetensi, serta penyediaan solusi teknologi digital berbasis web-based dan mobile terintegrasi.
+            </p>
+            <p class="profil-hero-desc profil-hero-desc-muted">
+              Perusahaan hadir sebagai mitra strategis bagi instansi pemerintah, rumah sakit (BLUD/RSUD/RS Swasta), BUMN, sektor korporasi, maupun pelaku usaha dalam meningkatkan kapasitas organisasi melalui pendekatan terpadu yang memadukan kompetensi SDM dengan inovasi teknologi informasi modern.
+            </p>
 
-      <!-- Nilai Layanan - 4 Pillars of Excellence -->
-      <div class="section-title-wrap text-center my-4">
-        <span class="subtitle-tag">Nilai Layanan Kami</span>
-        <h3>Komitmen Keunggulan PT. Akademi Profesional Indonesia</h3>
-        <p>Didukung tim multidisiplin: kepemimpinan, akuntansi keuangan, manajemen risiko, medis, paramedis, dan arsitek perangkat lunak.</p>
-      </div>
-      <div class="grid-4 mb-4" id="profile-values-grid">
-        <div class="feature-card glass-panel">
-          <div class="feature-icon-wrap"><i class="fas fa-medal"></i></div>
-          <h4>PROFESIONAL</h4>
-          <p>Berkomitmen pada kualitas, integritas, dan standar tertinggi dalam setiap program bimbingan teknis dan aplikasi.</p>
-        </div>
-        <div class="feature-card glass-panel">
-          <div class="feature-icon-wrap"><i class="fas fa-lightbulb"></i></div>
-          <h4>INOVATIF</h4>
-          <p>Menghadirkan solusi cerdas dan teknologi mutakhir untuk masa depan tata kelola rumah sakit modern.</p>
-        </div>
-        <div class="feature-card glass-panel">
-          <div class="feature-icon-wrap"><i class="fas fa-handshake"></i></div>
-          <h4>KOLABORATIF</h4>
-          <p>Sinergi dan kerja sama lintas disiplin untuk hasil yang lebih terukur dan berdaya guna.</p>
-        </div>
-        <div class="feature-card glass-panel">
-          <div class="feature-icon-wrap"><i class="fas fa-chart-line"></i></div>
-          <h4>BERDAMPAK</h4>
-          <p>Memberi nilai nyata bagi organisasi rumah sakit, pasien, dan masyarakat secara berkelanjutan.</p>
-        </div>
-      </div>
-
-      <!-- Legalitas & Administrasi Lengkap (PDF Page 3) -->
-      <div class="glass-panel p-4 mb-4">
-        <span class="subtitle-tag">Kepatuhan Hukum & Legalitas</span>
-        <h3>Legalitas & Kelengkapan Administrasi Perusahaan</h3>
-        <p class="text-muted">PT. Akademi Profesional Indonesia beroperasi secara sah berdasarkan hukum Republik Indonesia dan memenuhi legalitas perizinan berusaha berbasis risiko (OSS-RBA):</p>
-        
-        <div class="grid-2 mt-3">
-          <div class="glass-inset p-3">
-            <h6 class="font-bold text-primary mb-2"><i class="fas fa-certificate"></i> Dokumen Legalitas Resmi</h6>
-            <table class="table-legal" style="width: 100%; font-size: 0.85rem;">
-              <tr><td style="width: 40%; font-weight: 600; padding: 4px 0;">Nama Perusahaan:</td><td>PT. AKADEMI PROFESIONAL INDONESIA</td></tr>
-              <tr><td style="font-weight: 600; padding: 4px 0;">SK Pengesahan:</td><td>AHU-041019.AH.01.30. Tahun 2025 (Terdaftar: 3 Agustus 2025)</td></tr>
-              <tr><td style="font-weight: 600; padding: 4px 0;">Nomor Induk Berusaha (NIB):</td><td>0308250032922 (Sistem OSS Risk-Based Approach)</td></tr>
-              <tr><td style="font-weight: 600; padding: 4px 0;">NPWP Perusahaan:</td><td>33.750.330.1-185.000 (KPP Pratama Pekalongan)</td></tr>
-              <tr><td style="font-weight: 600; padding: 4px 0;">Status Modal:</td><td>PMDN (Penanaman Modal Dalam Negeri)</td></tr>
-            </table>
-          </div>
-
-          <div class="glass-inset p-3">
-            <h6 class="font-bold text-primary mb-2"><i class="fas fa-award"></i> Hak Kekayaan Intelektual (HAKI)</h6>
-            <div class="haki-credentials-grid">
-              <div class="haki-card">
-                <div class="haki-icon"><i class="fas fa-file-invoice-dollar"></i></div>
-                <div class="haki-info">
-                  <span class="haki-label">PINTAR UC</span>
-                  <span class="haki-number">No. 000831709</span>
-                  <span class="haki-desc">Sistem Unit Cost RS</span>
-                </div>
-              </div>
-              <div class="haki-card">
-                <div class="haki-icon"><i class="fas fa-hand-holding-usd"></i></div>
-                <div class="haki-info">
-                  <span class="haki-label">PINTAR JP</span>
-                  <span class="haki-number">No. 001299375</span>
-                  <span class="haki-desc">Remunerasi Jaspel</span>
-                </div>
-              </div>
-              <div class="haki-card">
-                <div class="haki-icon"><i class="fas fa-shield-alt"></i></div>
-                <div class="haki-info">
-                  <span class="haki-label">PINTAR MR</span>
-                  <span class="haki-number">No. 001299405</span>
-                  <span class="haki-desc">Manajemen Risiko RS</span>
-                </div>
+            <!-- Janji Layanan AKAPRO Glass Callout -->
+            <div class="profil-promise-card">
+              <div class="profil-promise-icon"><i class="fas fa-user-shield"></i></div>
+              <div class="profil-promise-text">
+                <strong>Janji Layanan AKAPRO:</strong>
+                <p><em>"Profesional dalam kompetensi, terukur dalam proses, transparan dalam tata kelola, berkelanjutan dalam kemitraan."</em></p>
               </div>
             </div>
           </div>
+
+          <!-- Mobile-only dedicated architectural visual -->
+          <div class="profil-hero-mobile-visual">
+            <img src="assets/images/profil-hero-building.jpg" alt="PT. Akademi Profesional Indonesia" class="profil-mobile-img" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <!-- Sweeping Corporate Blue & Gold Wave Divider -->
+        <div class="profil-hero-wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="profWaveBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0A3588"/>
+                <stop offset="50%" stop-color="#1360D8"/>
+                <stop offset="100%" stop-color="#0A2E7A"/>
+              </linearGradient>
+              <linearGradient id="profWaveGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+                <stop offset="55%" stop-color="#FF9500"/>
+                <stop offset="100%" stop-color="#FDE047"/>
+              </linearGradient>
+            </defs>
+            <path d="M560 72 C880 62 1180 34 1440 2 L1440 58 C1180 82 860 94 560 88 Z" fill="url(#profWaveGold)"/>
+            <path d="M0 18 C280 96 640 94 1020 56 C1220 36 1350 22 1440 14 L1440 120 L0 120 Z" fill="url(#profWaveBlue)"/>
+            <path d="M0 64 C320 116 680 108 1060 74 C1240 58 1360 48 1440 42 L1440 120 L0 120 Z" fill="#F2F7FE"/>
+          </svg>
         </div>
       </div>
 
-      <!-- Struktur Manajemen & Tim Ahli (PDF Page 5) -->
-      <div class="section-title-wrap text-center my-4">
-        <span class="subtitle-tag">Struktur Manajemen & Narasumber</span>
-        <h3>Tim Multidisiplin & Pakar Konsultan Rumah Sakit</h3>
-        <p>Memadukan kepemimpinan, akuntansi keuangan, medis, paramedis, manajemen risiko, dan teknologi informasi.</p>
-      </div>
+      <!-- 2. VISI & MISI PERUSAHAAN -->
+      <div class="profil-section-band">
+        <div class="container">
+          <div class="profil-visimisi-grid">
+            <div class="profil-vm-card">
+              <div class="profil-vm-head">
+                <span class="profil-vm-icon"><i class="fas fa-eye"></i></span>
+                <h2>VISI PERUSAHAAN</h2>
+              </div>
+              <p class="profil-vm-text">“Menjadi institusi profesional terdepan yang mempersiapkan talenta Indonesia dalam menghadapi era ekonomi digital melalui penyelenggaraan pembelajaran berkualitas, inovasi teknologi, serta kolaborasi strategis yang berkelanjutan.”</p>
+            </div>
 
-      <div class="grid-4 mb-4" id="profile-advisors-grid">
-        <!-- Injected via app.js -->
-      </div>
+            <div class="profil-vm-card">
+              <div class="profil-vm-head">
+                <span class="profil-vm-icon"><i class="fas fa-bullseye"></i></span>
+                <h2>MISI PERUSAHAAN</h2>
+              </div>
+              <ul class="profil-misi-list">
+                <li><i class="fas fa-check-circle"></i> <span>Menyelenggarakan program pelatihan dan bimbingan teknis yang berstandar tinggi serta relevan dengan perkembangan industri dan regulasi nasional.</span></li>
+                <li><i class="fas fa-check-circle"></i> <span>Mengembangkan solusi teknologi berbasis web dan mobile yang terintegrasi guna mendukung digitalisasi proses bisnis organisasi.</span></li>
+                <li><i class="fas fa-check-circle"></i> <span>Mendorong penerapan tata kelola yang transparan, akuntabel, dan berorientasi pada peningkatan kinerja.</span></li>
+                <li><i class="fas fa-check-circle"></i> <span>Membangun budaya transformasi digital di berbagai sektor melalui inovasi yang berkelanjutan.</span></li>
+              </ul>
+            </div>
+          </div>
 
+          <!-- 3. NILAI LAYANAN KAMI (4 PILLARS) -->
+          <div class="profil-values-block">
+            <div class="profil-center-head">
+              <div class="profil-eyebrow-lined">
+                <span></span>
+                <strong>Nilai Layanan Kami</strong>
+                <span></span>
+              </div>
+              <h2>Komitmen Keunggulan PT. Akademi Profesional Indonesia</h2>
+              <p>Didukung tim multidisiplin: kepemimpinan, akuntansi keuangan, manajemen risiko, medis, paramedis, dan arsitek perangkat lunak.</p>
+            </div>
 
+            <div class="profil-values-grid" id="profile-values-grid">
+              <div class="profil-val-card">
+                <span class="profil-val-icon"><i class="fas fa-medal"></i></span>
+                <h3>PROFESIONAL</h3>
+                <p>Berkomitmen pada kualitas, integritas, dan standar tertinggi dalam setiap program bimbingan teknis dan aplikasi.</p>
+              </div>
+              <div class="profil-val-card">
+                <span class="profil-val-icon"><i class="fas fa-lightbulb"></i></span>
+                <h3>INOVATIF</h3>
+                <p>Menghadirkan solusi cerdas dan teknologi mutakhir untuk masa depan tata kelola rumah sakit modern.</p>
+              </div>
+              <div class="profil-val-card">
+                <span class="profil-val-icon"><i class="fas fa-handshake"></i></span>
+                <h3>KOLABORATIF</h3>
+                <p>Sinergi dan kerja sama lintas disiplin untuk hasil yang lebih terukur dan berdaya guna.</p>
+              </div>
+              <div class="profil-val-card">
+                <span class="profil-val-icon"><i class="fas fa-chart-line"></i></span>
+                <h3>BERDAMPAK</h3>
+                <p>Memberi nilai nyata bagi organisasi rumah sakit, pasien, dan masyarakat secara berkelanjutan.</p>
+              </div>
+            </div>
+          </div>
 
-      <!-- Kantor & Kontak Resmi (PDF Page 6 & 7) -->
-      <div class="glass-panel profile-contact-panel p-4 mb-4">
-        <div class="grid-2 align-items-center">
-          <div class="profile-contact-details">
-            <span class="subtitle-tag">Kontak & Kantor Pusat</span>
-            <h3 class="company-official-name">PT. AKADEMI PROFESIONAL INDONESIA</h3>
-            <p class="company-lead-sub text-muted">Pusat Konsultasi, Pelatihan & Tata Kelola Fasyankes Indonesia</p>
-            
-            <div class="contact-list-clean mt-3">
-              <div class="contact-item-row">
-                <div class="contact-icon-bubble"><i class="fas fa-map-marker-alt text-primary"></i></div>
-                <div class="contact-text-content">
-                  <span class="contact-label font-bold text-dark">Alamat Kantor:</span>
-                  <span class="contact-val text-muted">Perum Saphire Townhouse Blok C-3, Jl. Truntum, Kel. Krapyak, Kec. Pekalongan Utara, Kota Pekalongan, Jawa Tengah 51147</span>
-                </div>
+          <!-- 4. LEGALITAS & HAKI CARD (MATCHING REFERENCE PANEL) -->
+          <div class="profil-legal-panel">
+            <div class="profil-legal-head">
+              <span class="profil-eyebrow-pill">Kepatuhan Hukum &amp; Legalitas</span>
+              <h2>Legalitas &amp; Kelengkapan Administrasi Perusahaan</h2>
+              <p>PT. Akademi Profesional Indonesia beroperasi secara sah berdasarkan hukum Republik Indonesia dan memenuhi legalitas perizinan berusaha berbasis risiko (OSS-RBA):</p>
+            </div>
+
+            <div class="profil-legal-grid">
+              <div class="profil-legal-table-box">
+                <h4><i class="fas fa-certificate"></i> Dokumen Legalitas Resmi</h4>
+                <table class="profil-legal-table">
+                  <tr><td>Nama Perusahaan</td><td>: PT. AKADEMI PROFESIONAL INDONESIA</td></tr>
+                  <tr><td>SK Pengesahan</td><td>: AHU-041019.AH.01.30. Tahun 2025 (Terdaftar: 3 Agustus 2025)</td></tr>
+                  <tr><td>Nomor Induk Berusaha (NIB)</td><td>: 0308250032922 (Sistem OSS Risk-Based Approach)</td></tr>
+                  <tr><td>NPWP Perusahaan</td><td>: 33.750.330.1-185.000 (KPP Pratama Pekalongan)</td></tr>
+                  <tr><td>Status Modal</td><td>: PMDN (Penanaman Modal Dalam Negeri)</td></tr>
+                </table>
               </div>
 
-              <div class="contact-item-row">
-                <div class="contact-icon-bubble"><i class="fas fa-user-tie text-primary"></i></div>
-                <div class="contact-text-content">
-                  <span class="contact-val font-semibold text-dark">Mukhsin Hadi, SE, M.Si</span>
-                </div>
-              </div>
-
-              <div class="contact-item-row">
-                <div class="contact-icon-bubble"><i class="fab fa-whatsapp text-success font-xl"></i></div>
-                <div class="contact-text-content">
-                  <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20PT.%20Akademi%20Profesional%20Indonesia." target="_blank" class="contact-val font-semibold text-dark hover-primary">085726112001</a>
-                </div>
-              </div>
-
-              <div class="contact-item-row">
-                <div class="contact-icon-bubble"><i class="far fa-envelope text-primary font-lg"></i></div>
-                <div class="contact-text-content">
-                  <a href="mailto:akademiprofesional@gmail.com" class="contact-val font-semibold text-dark hover-primary">akademiprofesional@gmail.com</a>
+              <div class="profil-haki-box">
+                <h4 class="profil-haki-title"><i class="fas fa-award"></i> Hak Kekayaan Intelektual (HAKI)</h4>
+                <div class="profil-haki-tiles">
+                  <div class="profil-haki-tile">
+                    <span class="profil-haki-tile-icon"><i class="fas fa-file-invoice-dollar"></i></span>
+                    <strong>PINTAR UC</strong>
+                    <span class="profil-haki-no">No. 000831709</span>
+                    <small>Sistem Unit Cost RS</small>
+                  </div>
+                  <div class="profil-haki-tile">
+                    <span class="profil-haki-tile-icon"><i class="fas fa-hand-holding-usd"></i></span>
+                    <strong>PINTAR JP</strong>
+                    <span class="profil-haki-no">No. 001299375</span>
+                    <small>Remunerasi Jaspel</small>
+                  </div>
+                  <div class="profil-haki-tile">
+                    <span class="profil-haki-tile-icon"><i class="fas fa-shield-alt"></i></span>
+                    <strong>PINTAR MR</strong>
+                    <span class="profil-haki-no">No. 001299405</span>
+                    <small>Manajemen Risiko RS</small>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="text-center p-3">
-            <div class="contact-action-card glass-inset p-4">
-              <div class="status-indicator-badge mb-2">
-                <span class="live-dot pulse"></span>
-                <span class="font-semibold text-success font-sm">Layanan Konsultasi Aktif</span>
+          <!-- 5. STRUKTUR MANAJEMEN & TIM AHLI -->
+          <div class="profil-team-block">
+            <div class="profil-center-head">
+              <div class="profil-eyebrow-lined">
+                <span></span>
+                <strong>Struktur Manajemen &amp; Narasumber</strong>
+                <span></span>
               </div>
-              <h4 class="mb-1 text-dark font-bold">Konsultasi Tata Kelola Fasyankes</h4>
-              <p class="text-muted font-sm mb-3">Diskusikan kebutuhan bimbingan teknis dan implementasi aplikasi bersama tim konsultan kami.</p>
-              <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20PT.%20Akademi%20Profesional%20Indonesia." target="_blank" class="btn btn-success btn-lg pulse-glow font-bold btn-chat-admin-unified">
-                <i class="fas fa-headset"></i> Chat Admin
-              </a>
-              <small class="text-muted d-block mt-2 font-xs"><i class="fas fa-bolt text-warning"></i> Respon Cepat Tim Konsultan Resmi</small>
+              <h2>Tim Multidisiplin &amp; Pakar Konsultan Rumah Sakit</h2>
+              <p>Memadukan kepemimpinan, akuntansi keuangan, medis, paramedis, manajemen risiko, dan teknologi informasi.</p>
+            </div>
+
+            <div class="grid-4 mb-4" id="profile-advisors-grid">
+              <!-- Injected via app.js -->
+            </div>
+          </div>
+
+          <!-- 6. KONTAK & KANTOR PUSAT -->
+          <div class="profil-contact-bar">
+            <div class="profil-center-head profil-contact-head">
+              <div class="profil-eyebrow-lined">
+                <span></span>
+                <strong>Kontak &amp; Kantor Pusat</strong>
+                <span></span>
+              </div>
+              <h2>PT. AKADEMI PROFESIONAL INDONESIA</h2>
+              <p>Pusat Konsultasi, Pelatihan &amp; Tata Kelola Fasyankes Indonesia</p>
+            </div>
+
+            <div class="profil-contact-grid">
+              <div class="profil-contact-items">
+                <div class="profil-c-item">
+                  <span class="profil-c-icon"><i class="fas fa-user-tie"></i></span>
+                  <div>
+                    <small>Penanggung Jawab</small>
+                    <strong>Mukhsin Hadi, SE, M.Si</strong>
+                  </div>
+                </div>
+                <div class="profil-c-item">
+                  <span class="profil-c-icon profil-c-icon-wa"><i class="fab fa-whatsapp"></i></span>
+                  <div>
+                    <small>WhatsApp Resmi</small>
+                    <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20PT.%20Akademi%20Profesional%20Indonesia." target="_blank">085726112001</a>
+                  </div>
+                </div>
+                <div class="profil-c-item profil-c-item-wide">
+                  <span class="profil-c-icon"><i class="far fa-envelope"></i></span>
+                  <div>
+                    <small>Email Resmi</small>
+                    <a href="mailto:akademiprofesional@gmail.com" class="profil-email-nowrap">akademiprofesional@gmail.com</a>
+                  </div>
+                </div>
+                <div class="profil-c-item profil-c-item-wide">
+                  <span class="profil-c-icon"><i class="fas fa-map-marker-alt"></i></span>
+                  <div>
+                    <small>Alamat Kantor</small>
+                    <strong>Perum Saphire Townhouse Blok C-3, Jl. Truntum, Kel. Krapyak, Kec. Pekalongan Utara, Kota Pekalongan, Jawa Tengah 51147</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="profil-contact-cta">
+                <span class="profil-cta-icon-ring"><i class="fas fa-headset"></i></span>
+                <h4>Konsultasi Tata Kelola Fasyankes</h4>
+                <p>Diskusikan kebutuhan bimbingan teknis dan implementasi aplikasi bersama tim konsultan kami.</p>
+                <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20PT.%20Akademi%20Profesional%20Indonesia." target="_blank" class="profil-btn-wa">
+                  <i class="fab fa-whatsapp"></i> Chat Admin
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
+      <!-- Bottom Corporate Wave Footer Accent -->
+      <div class="profil-bottom-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 38 C320 62 720 12 1120 28 C1280 34 1380 20 1440 12 L1440 64 L0 64 Z" fill="url(#profWaveBlue)"/>
+          <path d="M0 48 C280 64 560 44 860 32 C640 48 320 68 0 58 Z" fill="url(#profWaveGold)" opacity="0.85"/>
+        </svg>
+      </div>
     </div>
   </section>
 
@@ -800,28 +1227,115 @@
        SPA VIEW 4: GALERI DOKUMENTASI KEGIATAN & REKAM JEJAK RESMI
        ======================================================================== -->
   <section id="view-galeri" class="view-container">
-    <div class="container">
-      
-      <!-- Galeri Hero Banner -->
-      <div class="gallery-hero-banner glass-panel p-4 mb-4 text-center">
-        <div class="gallery-hero-content">
-          <span class="badge badge-primary-soft font-md mb-2" style="font-size: 0.95rem; padding: 0.45rem 1.25rem;"><i class="fas fa-camera-retro"></i> Galeri Kegiatan</span>
-          <p class="text-muted mt-2 mb-0">Dokumentasi nyata bimbingan teknis, implementasi sistem PINTARKITA, dan FGD tata kelola fasyankes di berbagai daerah di Indonesia.</p>
+    <div class="galeri-lp-root">
+
+      <!-- 1. FULL-BLEED EXECUTIVE GALLERY HERO -->
+      <div class="galeri-hero-band">
+        <div class="galeri-hero-bg" aria-hidden="true">
+          <img src="assets/images/profil-hero-building.jpg" alt="" class="galeri-hero-img" loading="eager" decoding="async">
+          <div class="galeri-hero-scrim"></div>
+        </div>
+
+        <div class="container galeri-hero-inner">
+          <div class="galeri-hero-left">
+            <span class="gal-pill-badge"><i class="fas fa-camera-retro"></i> Galeri Kegiatan</span>
+            <h1 class="gal-hero-h1">
+              <span>Bimbingan Teknis &amp; Pelatihan</span>
+              <span class="gal-h1-orange">Implementasi Aplikasi</span>
+            </h1>
+            <p class="gal-hero-sub-italic">PINTARKITA untuk Tata Kelola Rumah Sakit yang Lebih Unggul</p>
+            <p class="gal-hero-lead">Dokumentasi Pelatihan dan Pendampingan Implementasi Aplikasi PINTARKITA</p>
+          </div>
+
+          <div class="galeri-hero-collage" aria-hidden="true">
+            <div class="gal-collage-main">
+              <img src="assets/images/Galeri BPKP.jpg" alt="Bimtek Manajemen Risiko RS PINTARKITA" loading="eager" decoding="async">
+            </div>
+            <div class="gal-collage-sub">
+              <img src="assets/images/Gaeri Unit cost.jpg" alt="Pendampingan Implementasi Unit Cost RS" loading="eager" decoding="async">
+            </div>
+          </div>
+        </div>
+
+        <!-- Sweeping Blue & Golden-Orange Wave -->
+        <div class="gal-hero-wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 110" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="galWaveBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0A3588"/>
+                <stop offset="50%" stop-color="#1360D8"/>
+                <stop offset="100%" stop-color="#0A2E7A"/>
+              </linearGradient>
+              <linearGradient id="galWaveGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF7A00" stop-opacity="0"/>
+                <stop offset="55%" stop-color="#FF9500"/>
+                <stop offset="100%" stop-color="#FDE047"/>
+              </linearGradient>
+            </defs>
+            <path d="M620 68 C940 58 1200 32 1440 0 L1440 48 C1200 72 920 86 620 80 Z" fill="url(#galWaveGold)"/>
+            <path d="M0 18 C320 92 780 86 1440 20 L1440 110 L0 110 Z" fill="url(#galWaveBlue)"/>
+            <path d="M0 58 C360 106 820 96 1440 42 L1440 110 L0 110 Z" fill="#F2F7FE"/>
+          </svg>
         </div>
       </div>
 
-      <!-- Kategori Filter Tab -->
-      <div class="gallery-filter-strip mb-4">
-        <button class="gallery-filter-btn active" data-filter="all"><i class="fas fa-border-all"></i> Semua Foto</button>
-        <button class="gallery-filter-btn" data-filter="aplikasi"><i class="fas fa-laptop-medical"></i> Implementasi Aplikasi</button>
-        <button class="gallery-filter-btn" data-filter="bimtek"><i class="fas fa-chalkboard-teacher"></i> Bimtek & Pelatihan RS</button>
-        <button class="gallery-filter-btn" data-filter="fgd"><i class="fas fa-comments"></i> FGD & Tata Kelola</button>
-        <button class="gallery-filter-btn" data-filter="kemitraan"><i class="fas fa-handshake"></i> Kemitraan RS</button>
+      <!-- 2. FILTER PILLS & GALLERY PHOTO GRID -->
+      <div class="galeri-catalog-band">
+        <div class="container">
+          <!-- Kategori Filter Tab -->
+          <div class="gallery-filter-strip gal-filter-strip mb-4">
+            <button class="gallery-filter-btn active" data-filter="all"><i class="fas fa-border-all"></i> Semua Foto</button>
+            <button class="gallery-filter-btn" data-filter="aplikasi"><i class="fas fa-laptop-medical"></i> Implementasi Aplikasi</button>
+            <button class="gallery-filter-btn" data-filter="bimtek"><i class="fas fa-chalkboard-teacher"></i> Bimtek &amp; Pelatihan RS</button>
+            <button class="gallery-filter-btn" data-filter="fgd"><i class="fas fa-comments"></i> FGD &amp; Tata Kelola</button>
+            <button class="gallery-filter-btn" data-filter="kemitraan"><i class="fas fa-handshake"></i> Kemitraan RS</button>
+          </div>
+
+          <!-- Grid Foto Galeri -->
+          <div class="grid-3 gal-cards-grid" id="gallery-grid">
+            <!-- Injected via app.js -->
+          </div>
+        </div>
       </div>
 
-      <!-- Grid Foto Galeri -->
-      <div class="grid-3" id="gallery-grid">
-        <!-- Injected via app.js -->
+      <!-- 3. BOTTOM OPTIMIZATION CALLOUT & 4-PILLAR RIBBON -->
+      <div class="galeri-bottom-band">
+        <div class="container gal-bottom-inner">
+          <div class="gal-bottom-script">
+            <span>Bersama, Mewujudkan</span>
+            <span>Optimalisasi Manajemen</span>
+            <span class="gal-script-blue">Rumah Sakit Terintegrasi</span>
+          </div>
+
+          <div class="gal-trust-pill-bar">
+            <div class="gal-tp-item">
+              <i class="fas fa-shield-alt"></i>
+              <span>Profesional</span>
+            </div>
+            <div class="gal-tp-divider" aria-hidden="true"></div>
+            <div class="gal-tp-item">
+              <i class="fas fa-lightbulb"></i>
+              <span>Inovatif</span>
+            </div>
+            <div class="gal-tp-divider" aria-hidden="true"></div>
+            <div class="gal-tp-item">
+              <i class="fas fa-users"></i>
+              <span>Kolaboratif</span>
+            </div>
+            <div class="gal-tp-divider" aria-hidden="true"></div>
+            <div class="gal-tp-item">
+              <i class="fas fa-trophy"></i>
+              <span>Berorientasi Hasil</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gal-bottom-wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 78" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M560 54 C900 72 1200 36 1440 2 L1440 42 C1200 70 900 82 560 66 Z" fill="url(#galWaveGold)"/>
+            <path d="M0 30 C340 78 820 74 1440 18 L1440 78 L0 78 Z" fill="url(#galWaveBlue)"/>
+          </svg>
+        </div>
       </div>
 
     </div>
@@ -928,23 +1442,49 @@
   </div>
 
   <!-- ========================================================================
-       MODAL 3: ARTICLE READER MODAL
+       MODAL 3: EXECUTIVE ACADEMIC JOURNAL ARTICLE READER MODAL
        ======================================================================== -->
   <div class="modal-overlay" id="article-modal">
-    <div class="modal-dialog" style="max-width: 780px;">
-      <div class="modal-header">
-        <h4 id="art-modal-title">Judul Artikel</h4>
-        <button class="modal-close-btn" id="close-article-modal" title="Tutup">&times;</button>
-      </div>
-      <div class="modal-body">
-        <div class="article-meta mb-3" id="art-modal-meta"></div>
-        <div id="art-modal-body" class="article-content-typography"></div>
-        <div class="mt-4 p-3 glass-inset text-center">
-          <h5>Ingin Mendiskusikan Implementasi di Rumah Sakit Anda?</h5>
-          <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20tertarik%20dengan%20artikel%20dan%20ingin%20berkonsultasi%20langsung." target="_blank" class="btn btn-success mt-2">
-            <i class="fas fa-headset"></i> Chat Admin (085726112001)
-          </a>
+    <div class="modal-dialog journal-modal-dialog">
+      <div class="journal-modal-topbar">
+        <div class="journal-masthead-brand">
+          <img src="assets/icons/pintarkita-circle.svg" alt="PINTARKITA" width="26" height="26">
+          <span>JURNAL MANAJEMEN RUMAH SAKIT &bull; PINTARKITA</span>
         </div>
+        <div class="journal-topbar-actions">
+          <button type="button" class="journal-print-btn" id="btn-print-article" title="Cetak / Simpan PDF">
+            <i class="fas fa-print"></i> <span>Cetak / PDF</span>
+          </button>
+          <button class="modal-close-btn journal-close-btn" id="close-article-modal" title="Tutup">&times;</button>
+        </div>
+      </div>
+
+      <div class="modal-body journal-modal-body">
+        <article class="journal-paper-canvas">
+          <div class="journal-meta-top" id="art-modal-journal-code"></div>
+          <h1 class="journal-article-h1" id="art-modal-title">Judul Artikel</h1>
+          <div class="journal-byline-bar" id="art-modal-meta"></div>
+
+          <figure class="journal-cover-figure" id="art-modal-cover-wrap">
+            <img src="" alt="" id="art-modal-cover" class="journal-cover-img" loading="eager" decoding="async">
+          </figure>
+
+          <div class="journal-abstract-box" id="art-modal-abstract"></div>
+
+          <div id="art-modal-body" class="journal-prose-body"></div>
+
+          <section class="journal-references-box" id="art-modal-references"></section>
+
+          <div class="journal-consult-footer">
+            <div class="journal-consult-text">
+              <strong>Ingin Mendiskusikan Implementasi di Rumah Sakit Anda?</strong>
+              <span>Tim konsultan PT. Akademi Profesional Indonesia siap mendampingi penyusunan regulasi, bimbingan teknis, dan digitalisasi fasyankes Anda.</span>
+            </div>
+            <a href="https://wa.me/6285726112001?text=Halo%20Admin%20PINTARKITA,%20saya%20telah%20membaca%20artikel%20jurnal%20manajemen%20RS%20dan%20ingin%20berkonsultasi%20langsung." target="_blank" class="journal-wa-btn">
+              <i class="fas fa-headset"></i> Chat Admin (085726112001)
+            </a>
+          </div>
+        </article>
       </div>
     </div>
   </div>
@@ -1205,10 +1745,9 @@
     </div>
   </div>
 
-  <!-- Scripts -->
-  <!-- Scripts: data.js & app.js load first (critical), rest deferred -->
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <!-- Scripts: Non-blocking deferred execution in exact dependency order -->
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
   <script src="js/simulator.js" defer></script>
   <script src="js/lms.js" defer></script>
 </body>

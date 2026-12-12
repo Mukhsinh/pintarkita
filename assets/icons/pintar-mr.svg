@@ -1,31 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
   <defs>
-    <linearGradient id="blueGradMR" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0052D4"/>
-      <stop offset="100%" stop-color="#0A3F97"/>
+    <linearGradient id="mrBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2299FF"/>
+      <stop offset="50%" stop-color="#0052D4"/>
+      <stop offset="100%" stop-color="#0A2E7A"/>
     </linearGradient>
-    <linearGradient id="orangeGradMR" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFA800"/>
-      <stop offset="100%" stop-color="#FF5E00"/>
+    <linearGradient id="mrOrange" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="55%" stop-color="#FF9500"/>
+      <stop offset="100%" stop-color="#FCD34D"/>
     </linearGradient>
-    <filter id="shadowMR" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#003580" flood-opacity="0.25"/>
-    </filter>
   </defs>
-
-  <!-- Blue Shield Contour -->
-  <path d="M100,20 C135,32 170,30 170,30 C170,105 138,155 100,180 C62,155 30,105 30,30 C30,30 65,32 100,20 Z" 
-        fill="url(#blueGradMR)" filter="url(#shadowMR)"/>
-  
-  <!-- Inner Cutout/Glow Area -->
-  <path d="M100,38 C128,47 154,46 154,46 C154,103 128,142 100,163 C72,142 46,103 46,46 C46,46 72,47 100,38 Z" 
-        fill="#FFFFFF" opacity="0.95"/>
-        
-  <!-- Blue Inner Shield Shape -->
-  <path d="M100,48 C122,55 142,54 142,54 C142,98 122,130 100,147 C78,130 58,98 58,54 C58,54 78,55 100,48 Z" 
-        fill="url(#blueGradMR)"/>
-
-  <!-- Golden Orange Checkmark -->
-  <path d="M85,115 L66,95 C62,91 55,91 51,95 C47,99 47,106 51,110 L77,136 C81,140 88,140 92,136 L175,54 C179,50 179,43 175,39 C171,35 164,35 160,39 L85,115 Z" 
-        fill="url(#orangeGradMR)"/>
+  <!-- Shield Base -->
+  <path d="M60 15 L96 29 C96 63 83 88 60 101 C37 88 24 63 24 29 Z" fill="url(#mrBlue)"/>
+  <!-- Subtle Shield Left Highlight -->
+  <path d="M60 15 L24 29 C24 63 37 88 60 101 Z" fill="#FFFFFF" opacity="0.08"/>
+  <!-- Crisp White Checkmark -->
+  <path d="M44 59 L55 70 L78 45" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Dynamic Golden-Orange Orbital Swoosh -->
+  <path d="M22 86 C36 104 71 107 93 84 C104 72 108 55 104 40 C104 54 97 70 84 81 C67 95 40 97 22 86 Z" fill="url(#mrOrange)"/>
 </svg>

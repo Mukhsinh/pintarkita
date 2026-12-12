@@ -30,19 +30,40 @@ class PintarLmsEngine {
     this.setupEvents();
   }
 
-  renderCatalog(filterCategory = 'Semua Pelatihan') {
+  renderCatalog(filterCategory = 'Semua Pelatihan', searchQuery = '') {
     const grid = document.getElementById('lms-course-grid');
     if (!grid) return;
 
     const courses = PINTAR_DATA.lms.courses;
-    const filtered = (filterCategory === 'Semua Pelatihan' || filterCategory === 'Semua Kategori')
-      ? courses 
+    let filtered = (filterCategory === 'Semua Pelatihan' || filterCategory === 'Semua Kategori')
+      ? courses
       : courses.filter(c => c.category === filterCategory);
 
+    const q = (searchQuery || '').trim().toLowerCase();
+    if (q) {
+      filtered = filtered.filter(c =>
+        c.title.toLowerCase().includes(q) ||
+        c.description.toLowerCase().includes(q) ||
+        c.category.toLowerCase().includes(q) ||
+        (c.target && c.target.toLowerCase().includes(q))
+      );
+    }
+
+    if (!filtered.length) {
+      grid.innerHTML = `
+        <div class="pel-empty-state" style="grid-column: 1 / -1;">
+          <i class="fas fa-search"></i>
+          <h4>Pelatihan tidak ditemukan</h4>
+          <p>Coba kata kunci lain atau pilih kategori <strong>Semua Pelatihan RS</strong>.</p>
+        </div>
+      `;
+      return;
+    }
+
     grid.innerHTML = filtered.map(course => `
-      <div class="course-card glass-panel">
+      <div class="course-card pel-course-card">
         <div class="course-thumb-wrap">
-          <img src="${course.thumbnail}" alt="${course.title}" class="course-thumb" loading="lazy">
+          <img src="${course.thumbnail}" alt="${course.title}" class="course-thumb" loading="lazy" decoding="async">
           <span class="course-badge">${course.badge}</span>
           <span class="course-cat-tag">${course.category}</span>
         </div>
@@ -58,8 +79,8 @@ class PintarLmsEngine {
             <i class="fas fa-hospital-user text-primary"></i> <span>Sasaran: <strong>${course.target}</strong></span>
           </div>
           <div class="course-footer">
-            <button class="btn btn-primary btn-block open-course-btn" data-id="${course.id}">
-              <i class="fas fa-play-circle"></i> Buka Pembelajaran Diklat RS
+            <button class="pel-open-course-btn open-course-btn" data-id="${course.id}">
+              <i class="fas fa-play-circle"></i> <span>Buka Pembelajaran Online</span> <i class="fas fa-arrow-right"></i>
             </button>
           </div>
         </div>
@@ -76,15 +97,38 @@ class PintarLmsEngine {
   }
 
   setupEvents() {
+    let activeCategory = 'Semua Pelatihan';
+    const searchInput = document.getElementById('lms-search-input');
+    const searchBtn = document.getElementById('lms-search-btn');
+
+    const runFilter = () => {
+      const q = searchInput ? searchInput.value : '';
+      this.renderCatalog(activeCategory, q);
+    };
+
     // Category pills filter
     document.querySelectorAll('.lms-cat-pill').forEach(pill => {
-      pill.addEventListener('click', (e) => {
+      pill.addEventListener('click', () => {
         document.querySelectorAll('.lms-cat-pill').forEach(p => p.classList.remove('active'));
         pill.classList.add('active');
-        const cat = pill.dataset.cat;
-        this.renderCatalog(cat);
+        activeCategory = pill.dataset.cat;
+        runFilter();
       });
     });
+
+    // Live search filter
+    if (searchInput) {
+      searchInput.addEventListener('input', runFilter);
+      searchInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          runFilter();
+        }
+      });
+    }
+    if (searchBtn) {
+      searchBtn.addEventListener('click', runFilter);
+    }
 
     // Laporan Pelatihan PDF Trigger
     const laporanBtn = document.getElementById('btn-show-laporan');
@@ -161,17 +205,147 @@ class PintarLmsEngine {
     this.activeModuleIndex = 0;
     this.quizAnswers = {};
     this.userScore = null;
+    this.isFullFocusMode = false;
 
-    const modal = document.getElementById('lms-player-modal');
-    if (!modal) return;
+    const subView = document.getElementById('view-pelatihan-detail');
+    if (!subView) return;
 
-    document.getElementById('player-course-title').textContent = course.title;
-    document.getElementById('player-course-category').textContent = `${course.category} • ${course.duration}`;
+    // Switch SPA view cleanly to full-page pelatihan sub-page
+    document.querySelectorAll('.view-container').forEach(v => v.classList.remove('active'));
+    subView.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    subView.innerHTML = `
+      <div class="lms-subpage-root">
+        <!-- 1. FULL-BLEED EXECUTIVE HERO HEADER -->
+        <div class="lms-sub-hero">
+          <div class="lms-sub-hero-bg" aria-hidden="true">
+            <img src="assets/images/profil-hero-building.jpg" alt="" class="lms-sub-hero-img" loading="eager" decoding="async">
+            <div class="lms-sub-hero-scrim"></div>
+          </div>
+
+          <div class="container lms-sub-hero-inner">
+            <div class="lms-sub-topbar">
+              <button type="button" class="lms-sub-back-btn" id="btn-back-pelatihan">
+                <i class="fas fa-arrow-left"></i> Kembali ke Pelatihan
+              </button>
+              <span class="lms-sub-cat-chip">
+                <i class="fas fa-graduation-cap"></i> ${course.category} &bull; ${course.duration}
+              </span>
+            </div>
+
+            <div class="lms-sub-hero-text">
+              <h1 class="lms-sub-h1">${course.title}</h1>
+              <p class="lms-sub-tagline">Tingkatkan Kompetensi, Wujudkan Rumah Sakit yang Efisien dan Berkualitas</p>
+            </div>
+          </div>
+
+          <!-- Sweeping Blue & Golden Wave -->
+          <div class="lms-sub-hero-wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="lmsWaveBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#0A3588"/>
+                  <stop offset="50%" stop-color="#1360D8"/>
+                  <stop offset="100%" stop-color="#0A2E7A"/>
+                </linearGradient>
+                <linearGradient id="lmsWaveGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#FF7A00" stop-opacity="0"/>
+                  <stop offset="55%" stop-color="#FF9500"/>
+                  <stop offset="100%" stop-color="#FDE047"/>
+                </linearGradient>
+              </defs>
+              <path d="M720 68 C1020 56 1260 28 1440 0 L1440 46 C1240 72 980 86 720 82 Z" fill="url(#lmsWaveGold)"/>
+              <path d="M0 44 C360 104 860 92 1440 16 L1440 120 L0 120 Z" fill="url(#lmsWaveBlue)"/>
+              <path d="M0 72 C380 118 880 106 1440 42 L1440 120 L0 120 Z" fill="#EDF4FD"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 2. FULL-WIDTH EXECUTIVE LEARNING STAGE CARD -->
+        <div class="lms-sub-stage-band">
+          <div class="container lms-sub-wide-container">
+            <div class="lms-sub-card" id="lms-sub-card">
+              <!-- Left Syllabus Sidebar -->
+              <aside class="lms-sub-sidebar" id="lms-sub-sidebar">
+                <div class="lms-syllabus-pill">
+                  <i class="fas fa-play-circle"></i> Silabus Materi Bimbingan Teknis
+                </div>
+
+                <div class="lms-sub-mod-list" id="player-module-list">
+                  <!-- Rendered via renderModuleList() -->
+                </div>
+
+                <div class="lms-sub-sidebar-actions">
+                  <button type="button" class="lms-side-tool-btn" id="sub-btn-certificate">
+                    <i class="fas fa-award"></i> Sertifikat Digital
+                  </button>
+                  <button type="button" class="lms-side-tool-btn" id="sub-btn-laporan">
+                    <i class="fas fa-file-alt"></i> Laporan Diklat
+                  </button>
+                </div>
+              </aside>
+
+              <!-- Right Active Learning Content Area -->
+              <div class="lms-sub-main">
+                <div class="lms-sub-stage-bar">
+                  <span class="lms-active-mod-label" id="lms-active-mod-label">Materi Aktif</span>
+                  <button type="button" class="lms-expand-toggle-btn" id="btn-toggle-full-stage" title="Perluas tampilan materi secara penuh">
+                    <i class="fas fa-expand-alt"></i> <span>Tampilan Penuh</span>
+                  </button>
+                </div>
+
+                <div id="player-content-area" class="lms-sub-content-area">
+                  <!-- Loaded via loadModuleContent() -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. BOTTOM ROYAL-NAVY TRUST RIBBON BAR -->
+        <div class="lms-sub-bottom-ribbon">
+          <div class="container lms-ribbon-inner">
+            <div class="lms-ribbon-item"><i class="fas fa-shield-alt"></i> <span>Profesional</span></div>
+            <div class="lms-ribbon-item"><i class="fas fa-lightbulb"></i> <span>Inovatif</span></div>
+            <div class="lms-ribbon-item"><i class="fas fa-users"></i> <span>Kolaboratif</span></div>
+            <div class="lms-ribbon-item"><i class="fas fa-trophy"></i> <span>Berorientasi Hasil</span></div>
+          </div>
+        </div>
+      </div>
+    `;
+
+    // Bind back to Pelatihan catalog
+    const backBtn = document.getElementById('btn-back-pelatihan');
+    if (backBtn) {
+      backBtn.addEventListener('click', () => {
+        if (window.PintarKita) {
+          window.PintarKita.switchView('pelatihan');
+        }
+      });
+    }
+
+    // Bind full-width focus mode toggle
+    const toggleBtn = document.getElementById('btn-toggle-full-stage');
+    const cardEl = document.getElementById('lms-sub-card');
+    if (toggleBtn && cardEl) {
+      toggleBtn.addEventListener('click', () => {
+        this.isFullFocusMode = !this.isFullFocusMode;
+        cardEl.classList.toggle('is-full-stage', this.isFullFocusMode);
+        toggleBtn.innerHTML = this.isFullFocusMode
+          ? '<i class="fas fa-compress-alt"></i> <span>Tampilkan Silabus</span>'
+          : '<i class="fas fa-expand-alt"></i> <span>Tampilan Penuh</span>';
+      });
+    }
+
+    // Bind sidebar certificate & laporan modals
+    const subCertBtn = document.getElementById('sub-btn-certificate');
+    if (subCertBtn) subCertBtn.addEventListener('click', () => this.showCertificateModal());
+    const subLapBtn = document.getElementById('sub-btn-laporan');
+    if (subLapBtn) subLapBtn.addEventListener('click', () => this.showLaporanModal());
 
     this.renderModuleList();
     this.loadModuleContent(0);
-
-    modal.classList.add('open');
   }
 
   renderModuleList() {
@@ -179,23 +353,28 @@ class PintarLmsEngine {
     if (!listEl || !this.currentCourse) return;
 
     listEl.innerHTML = this.currentCourse.modules.map((m, idx) => `
-      <div class="player-mod-item ${idx === this.activeModuleIndex ? 'active' : ''}" data-idx="${idx}">
-        <div class="mod-icon">
-          ${m.type === 'video' ? '<i class="fas fa-play-circle text-primary"></i>' : m.type === 'pdf' ? '<i class="fas fa-file-pdf text-danger"></i>' : '<i class="fas fa-clipboard-check text-warning"></i>'}
-        </div>
-        <div class="mod-info">
-          <h6>${m.title}</h6>
+      <button type="button" class="lms-mod-card ${idx === this.activeModuleIndex ? 'active' : ''}" data-idx="${idx}">
+        <span class="lms-mod-icon ${m.type === 'video' ? 'icon-video' : m.type === 'pdf' ? 'icon-pdf' : 'icon-quiz'}">
+          ${m.type === 'video' ? '<i class="fas fa-play"></i>' : m.type === 'pdf' ? '<i class="fas fa-file-pdf"></i>' : '<i class="fas fa-file-alt"></i>'}
+        </span>
+        <span class="lms-mod-text">
+          <strong>${m.title}</strong>
           <small>${m.type === 'video' ? `Video Tutorial (${m.duration})` : m.type === 'pdf' ? `Buku Regulasi/Kerja PDF (${m.pages} Halaman)` : 'Kuis Evaluasi Kompetensi'}</small>
-        </div>
-      </div>
+        </span>
+      </button>
     `).join('');
 
-    listEl.querySelectorAll('.player-mod-item').forEach(item => {
+    listEl.querySelectorAll('.lms-mod-card').forEach(item => {
       item.addEventListener('click', () => {
         const idx = Number(item.dataset.idx);
         this.activeModuleIndex = idx;
         this.renderModuleList();
         this.loadModuleContent(idx);
+        // On smaller screens, scroll smoothly to the active module content
+        if (window.innerWidth < 992) {
+          const area = document.getElementById('player-content-area');
+          if (area) area.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
       });
     });
   }
@@ -207,62 +386,78 @@ class PintarLmsEngine {
     const mod = this.currentCourse.modules[index];
     if (!mod) return;
 
+    const activeLbl = document.getElementById('lms-active-mod-label');
+    if (activeLbl) {
+      activeLbl.innerHTML = `<i class="${mod.type === 'video' ? 'fas fa-video' : mod.type === 'pdf' ? 'fas fa-file-pdf' : 'fas fa-clipboard-check'}"></i> ${mod.title}`;
+    }
+
     if (mod.type === 'video') {
+      const pdfModIdx = this.currentCourse.modules.findIndex(m => m.type === 'pdf');
       contentArea.innerHTML = `
-        <div class="video-player-container">
-          <div class="video-frame glass-panel">
-            <video controls poster="${this.currentCourse.thumbnail}" class="responsive-video">
+        <div class="lms-video-stage">
+          <div class="lms-video-frame">
+            <video controls poster="${this.currentCourse.thumbnail}" class="responsive-video" playsinline>
               <source src="${mod.src || 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4'}" type="video/mp4">
               Browser Anda tidak mendukung pemutar video HTML5.
             </video>
           </div>
-          <div class="video-meta-box mt-3 p-3 glass-inset">
-            <h4><i class="fas fa-film text-primary"></i> ${mod.title}</h4>
-            <p>${mod.videoSummary || 'Materi bimbingan teknis interaktif disiapkan oleh narasumber praktisi rumah sakit dan konsultan manajemen PT. Akademi Profesional Indonesia.'}</p>
-            <div class="d-flex flex-wrap gap-2 mt-2">
-              <span class="badge badge-success"><i class="fas fa-check"></i> Kualitas HD 1080p</span>
-              <span class="badge badge-blue"><i class="fas fa-hospital"></i> Standar RS BLUD & Swasta</span>
-              <button class="btn btn-sm btn-outline-primary ml-auto" onclick="alert('Bahan paparan dan dokumen regulasi resmi telah tersedia pada Modul 2.');">
+          <div class="lms-video-meta">
+            <h3 class="lms-mod-heading"><i class="fas fa-video"></i> ${mod.title}</h3>
+            <p class="lms-mod-summary">${mod.videoSummary || 'Materi bimbingan teknis interaktif disiapkan oleh narasumber praktisi rumah sakit dan konsultan manajemen PT. Akademi Profesional Indonesia.'}</p>
+            <div class="lms-mod-badges-row">
+              <div class="lms-mod-badges">
+                <span class="lms-badge-hd"><i class="fas fa-check"></i> KUALITAS HD 1080P</span>
+                <span class="lms-badge-std"><i class="fas fa-hospital"></i> STANDAR RS BLUD &amp; SWASTA</span>
+              </div>
+              <button type="button" class="lms-btn-outline-pdf" id="btn-jump-pdf-mod">
                 <i class="fas fa-download"></i> Unduh Bahan Paparan PDF
               </button>
             </div>
           </div>
         </div>
       `;
+
+      const jumpPdfBtn = document.getElementById('btn-jump-pdf-mod');
+      if (jumpPdfBtn) {
+        jumpPdfBtn.addEventListener('click', () => {
+          if (pdfModIdx >= 0) {
+            this.activeModuleIndex = pdfModIdx;
+            this.renderModuleList();
+            this.loadModuleContent(pdfModIdx);
+          } else {
+            window.print();
+          }
+        });
+      }
     } else if (mod.type === 'pdf') {
       contentArea.innerHTML = `
-        <div class="pdf-reader-container glass-panel p-3">
-          <div class="pdf-toolbar d-flex align-items-center justify-content-between mb-3">
+        <div class="lms-pdf-stage">
+          <div class="lms-pdf-toolbar">
             <div>
-              <span class="badge badge-danger"><i class="fas fa-file-pdf"></i> DOKUMEN MODUL RESMI DIKLAT RS</span>
-              <h5 class="mt-1">${mod.title}</h5>
+              <span class="lms-pdf-tag"><i class="fas fa-file-pdf"></i> DOKUMEN MODUL RESMI DIKLAT RS</span>
+              <h3 class="lms-mod-heading mt-1">${mod.title}</h3>
             </div>
-            <div class="btn-group">
-              <button class="btn btn-sm btn-secondary" onclick="alert('Zoom Out');"><i class="fas fa-search-minus"></i></button>
-              <button class="btn btn-sm btn-secondary" onclick="alert('Zoom In');"><i class="fas fa-search-plus"></i></button>
-              <button class="btn btn-sm btn-primary" onclick="alert('Dokumen modul regulasi berhasil diunduh.');">
-                <i class="fas fa-download"></i> Unduh Dokumen Resmi
-              </button>
-            </div>
+            <button type="button" class="lms-btn-primary-sm" onclick="window.print();">
+              <i class="fas fa-print"></i> Cetak / Simpan PDF
+            </button>
           </div>
 
-          <div class="pdf-sheet glass-inset p-4">
-            <div class="pdf-header border-bottom pb-3 mb-3">
-              <div class="d-flex justify-content-between">
+          <div class="lms-pdf-sheet">
+            <div class="lms-pdf-kop">
+              <div>
                 <strong>PT. AKADEMI PROFESIONAL INDONESIA (AKAPRO)</strong>
-                <span>DIVISI DIKLAT & KONSULTASI FASYANKES</span>
+                <small>DIVISI DIKLAT &amp; KONSULTASI FASYANKES &bull; PINTARKITA</small>
               </div>
-              <h4 class="text-primary mt-2">${mod.title}</h4>
-              <p class="text-muted small">Disusun oleh Tim Konsultan & Master Trainer PT. Akademi Profesional Indonesia</p>
+              <span class="lms-pdf-pages">${mod.pages || 32} Halaman</span>
             </div>
 
-            <div class="pdf-body text-dark">
-              <h5>1. DASAR HUKUM & STANDAR REGULASI RUMAH SAKIT</h5>
+            <div class="lms-pdf-body">
+              <h4>1. Dasar Hukum &amp; Standar Regulasi Rumah Sakit</h4>
               <p>${mod.pdfSummary || 'Pedoman teknis komprehensif yang dirancang untuk memperkuat tata kelola keuangan, manajemen risiko, dan operasional rumah sakit di Indonesia.'}</p>
-              
-              <h5 class="mt-3">2. KERANGKA KERJA IMPLEMENTASI</h5>
+
+              <h4>2. Kerangka Kerja Implementasi</h4>
               <ul>
-                <li>Kepatuhan terhadap Permenkes No. 85/2015, Permendagri 79/2018 (BLUD), dan PMK No. 168/2023.</li>
+                <li>Kepatuhan terhadap Permenkes No. 3/2023, Permendagri 79/2018 (BLUD), dan PMK No. 168/2023.</li>
                 <li>Standar Akreditasi Rumah Sakit Kementerian Kesehatan RI (STARKES) dan ISO 31000:2018.</li>
                 <li>Pemanfaatan sistem aplikasi terintegrasi untuk akuntabilitas saat pemeriksaan audit BPKP atau Inspektorat Daerah.</li>
               </ul>

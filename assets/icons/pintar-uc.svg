@@ -1,44 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
   <defs>
-    <linearGradient id="blueGradUC" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0066FF"/>
-      <stop offset="50%" stop-color="#0052D4"/>
-      <stop offset="100%" stop-color="#0A3F97"/>
+    <linearGradient id="ucBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D8BFF"/>
+      <stop offset="55%" stop-color="#0052D4"/>
+      <stop offset="100%" stop-color="#0A2E7A"/>
     </linearGradient>
-    <linearGradient id="orangeGradUC" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF5E00"/>
-      <stop offset="50%" stop-color="#FF8A00"/>
-      <stop offset="100%" stop-color="#FFA800"/>
+    <linearGradient id="ucGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="50%" stop-color="#FF9500"/>
+      <stop offset="100%" stop-color="#EA580C"/>
     </linearGradient>
-    <filter id="shadowUC" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#003580" flood-opacity="0.25"/>
-    </filter>
   </defs>
-
-  <!-- Modern Calculator & Clinical Unit Cost Tablet in Royal Blue -->
-  <rect x="42" y="24" width="116" height="152" rx="24" fill="url(#blueGradUC)" filter="url(#shadowUC)"/>
-  
-  <!-- Digital Screen Display -->
-  <rect x="58" y="42" width="84" height="34" rx="10" fill="#FFFFFF" opacity="0.95"/>
-  <!-- Currency / Real Cost Trend Symbol inside Screen -->
-  <text x="68" y="66" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="20" fill="#0A3F97">Rp</text>
-  <circle cx="126" cy="56" r="4" fill="#00D2FE"/>
-  <circle cx="114" cy="62" r="3" fill="#FF8A00"/>
-
-  <!-- Calculator Keypad Nodes -->
-  <circle cx="70" cy="98" r="9" fill="#FFFFFF" opacity="0.9"/>
-  <circle cx="100" cy="98" r="9" fill="#FFFFFF" opacity="0.9"/>
-  <circle cx="130" cy="98" r="9" fill="#FFFFFF" opacity="0.9"/>
-  
-  <circle cx="70" cy="124" r="9" fill="#FFFFFF" opacity="0.9"/>
-  <circle cx="100" cy="124" r="9" fill="#FFFFFF" opacity="0.9"/>
-  <circle cx="130" cy="124" r="9" fill="#FFFFFF" opacity="0.9"/>
-
-  <circle cx="70" cy="150" r="9" fill="#FFFFFF" opacity="0.9"/>
-  <!-- Key Action Equal Node in Orange -->
-  <rect x="91" y="141" width="48" height="18" rx="9" fill="url(#orangeGradUC)"/>
-
-  <!-- Dynamic Orange Orbit Ring (Cost Driver & Efficiency) -->
-  <path d="M145,28 C175,55 178,110 152,155 C146,165 136,174 126,180 C140,165 152,135 150,105 C148,70 125,45 105,35 C120,30 135,27 145,28 Z" 
-        fill="url(#orangeGradUC)"/>
+  <!-- Dynamic Orange Swoosh Behind Right -->
+  <path d="M56 102 C82 99 102 80 104 54 C105 42 100 32 94 27 C99 39 98 56 89 71 C80 86 67 94 52 98 Z" fill="url(#ucGold)"/>
+  <!-- Blue Calculator Body -->
+  <rect x="20" y="16" width="60" height="78" rx="14" fill="url(#ucBlue)"/>
+  <!-- Calculator Screen -->
+  <rect x="30" y="27" width="40" height="15" rx="5" fill="#FFFFFF" opacity="0.96"/>
+  <!-- Keypad Dots/Buttons -->
+  <rect x="30" y="50" width="10" height="9" rx="3.5" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="45" y="50" width="10" height="9" rx="3.5" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="60" y="50" width="10" height="9" rx="3.5" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="30" y="64" width="10" height="9" rx="3.5" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="45" y="64" width="10" height="9" rx="3.5" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="60" y="64" width="10" height="9" rx="3.5" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="30" y="78" width="10" height="9" rx="3.5" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="45" y="78" width="10" height="9" rx="3.5" fill="#FFFFFF" opacity="0.95"/>
+  <!-- Stacked Gold Coins Front Right -->
+  <g>
+    <path d="M59 86 C59 92 71 95 79 95 C87 95 99 92 99 86 L99 96 C99 102 87 105 79 105 C71 105 59 102 59 96 Z" fill="#D97706"/>
+    <path d="M59 76 C59 82 71 85 79 85 C87 85 99 82 99 76 L99 86 C99 92 87 95 79 95 C71 95 59 92 59 86 Z" fill="#F59E0B"/>
+    <ellipse cx="79" cy="76" rx="20" ry="7.5" fill="#FDE047" stroke="#F59E0B" stroke-width="1.5"/>
+    <ellipse cx="79" cy="76" rx="13" ry="4.5" fill="none" stroke="#EA580C" stroke-width="1.2" opacity="0.45"/>
+  </g>
 </svg>

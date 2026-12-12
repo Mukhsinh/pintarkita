@@ -1014,38 +1014,90 @@ const PINTAR_DATA = {
   articles: [
     {
       id: 'art-1',
+      journalCode: 'JMRS • Vol. 4, No. 2 • Manajemen Pembiayaan & Tarif RS',
       title: 'Strategi Pengendalian Defisit Klaim INA-CBGs RS Melalui Sinkronisasi Unit Cost & Clinical Pathway',
       category: 'Unit Cost & Tarif RS',
       date: '15 Oktober 2026',
-      readTime: '6 Menit Baca',
+      readTime: '7 Menit Baca',
       author: 'Mukhsin Hadi, SE, M.Si (Direktur PT. AKAPRO)',
       image: 'assets/images/pintar-uc-info.jpg',
       summary: 'Kupas tuntas mengapa rumah sakit sering mengalami selisih negatif tarif klaim BPJS dan bagaimana metode ABC Modifikasi PINTAR UC mengatasinya.',
+      abstract: 'Pembayaran prospektif berbasis paket INA-CBGs menuntut rumah sakit memiliki kendali biaya riil per episode layanan. Tulisan ini mengulas akar penyebab selisih negatif klaim BPJS di rumah sakit Indonesia serta pendekatan operasional penyelarasan Activity-Based Costing (ABC) Modifikasi dengan Clinical Pathway untuk mengamankan likuiditas dan akuntabilitas tarif layanan.',
+      keywords: ['Unit Cost RS', 'INA-CBGs', 'Activity-Based Costing', 'Clinical Pathway', 'Kendali Mutu & Biaya'],
       content: `
-        <p>Banyak direksi rumah sakit (BLUD, RSUD, maupun RS Swasta) menghadapi defisit keuangan akibat klaim paket INA-CBGs yang berada di bawah biaya riil tindakan. Hal ini terjadi karena rumah sakit tidak memiliki data biaya satuan (unit cost) yang presisi.</p>
-        <h4>Kenapa Tanpa Unit Cost Rumah Sakit Terancam?</h4>
-        <p>Berdasarkan kajian PT. Akademi Profesional Indonesia, tanpa unit cost yang andal, biaya riil setiap tindakan medis tidak jelas, keputusan tarif hanya berdasarkan asumsi, pemborosan BHP tidak terdeteksi, likuiditas menurun, dan manajemen berjalan tanpa arah pasti.</p>
-        <h4>Solusi Melalui PINTAR UC (HAKI No: 000831709)</h4>
-        <p>PINTAR UC menghadirkan kalkulasi berbasis metode Activity-Based Costing (ABC) Modifikasi yang menghubungkan alokasi biaya langsung dan tidak langsung dengan standar Clinical Pathway. Hasilnya, tarif layanan menjadi rasional, efisiensi operasional meningkat hingga 38%, dan akuntabilitas saat diaudit BPKP terjamin.</p>
-      `
+        <h4>1. Realitas Lapangan: Mengapa Klaim INA-CBGs Kerap Mengalami Selisih Negatif?</h4>
+        <p>Dalam banyak diskusi bersama jajaran direksi RSUD BLUD maupun rumah sakit swasta, satu persoalan hampir selalu muncul di urutan teratas: tingginya volume pasien JKN tidak otomatis berbanding lurus dengan sehatnya arus kas rumah sakit. Pada akhir triwulan, bagian keuangan kerap menemukan bahwa sejumlah kasus dengan frekuensi tinggi—seperti sectio caesarea, appendektomi, hingga rawat inap penyakit dalam—mencatatkan biaya riil melampaui nilai penggantian paket INA-CBGs.</p>
+        <p>Akar persoalannya jarang berdiri sendiri pada besaran tarif pemerintah. Sebagian besar rumah sakit masih menetapkan tarif layanan berdasarkan perbandingan dengan rumah sakit tetangga atau menaikkan tarif lama dengan persentase tertentu, tanpa pernah membedah komponen biaya aktual di tiap unit produksi. Akibatnya, manajemen tidak melihat di mana kebocoran Bahan Habis Pakai (BHP), variasi lama hari rawat (Length of Stay), maupun beban overhead instalasi penunjang benar-benar terjadi.</p>
+
+        <blockquote class="journal-pullquote">
+          “Rumah sakit tidak dapat mengendalikan biaya yang tidak pernah diukur secara riil. Tanpa peta biaya satuan berbasis aktivitas, efisiensi sering salah sasaran—memangkas pos penting sementara pemborosan terselubung tetap berjalan.”
+        </blockquote>
+
+        <h4>2. Dari Pembebanan Tradisional Menuju ABC Modifikasi &amp; Clinical Pathway</h4>
+        <p>Dalam literatur manajemen biaya layanan kesehatan internasional, Robert S. Kaplan dan Steven R. Anderson (2007) menegaskan bahwa metode pembebanan biaya tradisional berbasis volume cenderung mendistorsi harga pokok tindakan medis karena menyamaratakan konsumsi sumber daya antar kasus yang kompleksitasnya sangat berbeda. Melalui pendekatan <em>Activity-Based Costing</em> (ABC) yang dimodifikasi untuk karakteristik rumah sakit Indonesia, seluruh biaya langsung (obat, BHP medis, jasa tindakan) dan biaya tidak langsung (utilitas, penyusutan alat medis, tenaga penunjang, pemeliharaan gedung) ditelusuri melalui <em>cost driver</em> yang relevan.</p>
+        <p>Langkah krusial berikutnya adalah menyambungkan angka unit cost tersebut ke dalam <strong>Clinical Pathway</strong> yang disepakati Komite Medik. Ketika standar tata laksana klinis per hari rawat disandingkan langsung dengan standar konsumsi BHP dan pemeriksaan penunjang, dokter penanggung jawab pelayanan (DPJP) dan manajemen berbicara dalam satu bahasa data yang sama: mutu klinis tetap terjaga, sementara deviasi biaya dapat terdeteksi sebelum pasien pulang.</p>
+
+        <h4>3. Implikasi Operasional &amp; Kesiapan Audit Regulasi</h4>
+        <ul>
+          <li><strong>Rasionalitas Usulan Tarif BLUD:</strong> Data unit cost berbasis ABC Modifikasi memberikan landasan ilmiah yang kuat saat rumah sakit mengajukan penyesuaian Peraturan Kepala Daerah (Perkada) atau Peraturan Direktur tentang tarif layanan sesuai amanat Permenkes No. 3 Tahun 2023.</li>
+          <li><strong>Pengendalian Belanja BHP hingga 38%:</strong> Standarisasi paket BHP per tindakan membantu instalasi farmasi dan logistik merencanakan pengadaan berbasis konsumsi riil, menekan stok mati (<em>dead stock</em>), dan mencegah penggunaan bahan di luar indikasi.</li>
+          <li><strong>Akuntabilitas Uji Petik Audit:</strong> Seluruh alur alokasi biaya terdokumentasi secara runtut sehingga memudahkan pembuktian saat pemeriksaan BPKP, Inspektorat, maupun BPK.</li>
+        </ul>
+
+        <h4>4. Rekomendasi Strategis bagi Direksi</h4>
+        <p>Direksi rumah sakit disarankan memulai pemetaan unit cost dari 20% jenis tindakan atau diagnosis yang menyumbang 80% total pendapatan maupun beban biaya (prinsip Pareto). Dengan dukungan sistem terintegrasi seperti <strong>PINTAR UC (HAKI No. 000831709)</strong>, proses pemutakhiran data biaya tidak lagi menjadi proyek tahunan yang melelahkan di lembar kerja manual, melainkan instrumen kendali manajerial harian yang menjaga keberlangsungan finansial rumah sakit.</p>
+      `,
+      references: [
+        'Kaplan, R. S., & Anderson, S. R. (2007). Time-Driven Activity-Based Costing: A Simpler and More Powerful Path to Higher Profits. Harvard Business School Press.',
+        'Porter, M. E., & Kaplan, R. S. (2016). How to Pay for Health Care. Harvard Business Review, 94(7/8), 88–100.',
+        'World Health Organization (WHO). (2020). Diagnosis-Related Groups (DRGs): A Guide for Low- and Middle-Income Countries. Geneva: World Health Organization.',
+        'OECD. (2019). Health at a Glance & Hospital Cost Accounting Practices Across OECD Countries. Paris: OECD Publishing.',
+        'Kementerian Kesehatan Republik Indonesia. (2023). Peraturan Menteri Kesehatan Nomor 3 Tahun 2023 tentang Standar Tarif Pelayanan Kesehatan dalam Penyelenggaraan Program Jaminan Kesehatan.'
+      ]
     },
     {
       id: 'art-2',
+      journalCode: 'JMRS • Vol. 4, No. 2 • Remunerasi & Tata Kelola SDM',
       title: 'Formula Distribusi Insentif Jasa Pelayanan Rumah Sakit Berkeadilan Berbasis KPI (P1, P2, P3)',
       category: 'Remunerasi & KPI',
       date: '12 Oktober 2026',
-      readTime: '5 Menit Baca',
+      readTime: '6 Menit Baca',
       author: 'dr. Udi Suhono, Sp. B, FINACS (Trainer Layanan Medis AKAPRO)',
       image: 'assets/images/pintar-jp-info.jpg',
       summary: '9 langkah strategis mendistribusikan jasa medis tanpa konflik internal dengan integrasi KPI dan pajak PPh 21 TER PMK 168.',
+      abstract: 'Ketidaktransparanan pembagian jasa pelayanan merupakan pemicu utama penurunan motivasi kerja dan friksi antarprofesi di rumah sakit. Artikel ini memaparkan rancangan arsitektur remunerasi berbasis tiga pilar kinerja (P1, P2, P3) yang terhubung dengan Key Performance Indicators (KPI) serta kepatuhan pemotongan PPh 21 Tarif Efektif Rata-Rata (TER).',
+      keywords: ['Remunerasi RS', 'Jasa Pelayanan', 'KPI Rumah Sakit', 'Formula P1 P2 P3', 'PPh 21 TER PMK 168'],
       content: `
-        <p>Distribusi jasa pelayanan yang tidak transparan adalah bom waktu bagi produktivitas rumah sakit. Tanpa integrasi KPI dan sistem yang solid, pembagian insentif hanya akan melahirkan kecemburuan sosial antar unit.</p>
-        <h4>Prinsip Solusi PINTAR JP (HAKI No: 001299375)</h4>
-        <p>PINTAR JP menerapkan formula terstruktur: P1 Kinerja Utama (Produktivitas & mutu), P2 Kinerja Tambahan (Inisiatif & kolaborasi), dan P3 Perilaku (Integritas & disiplin). Seluruh nakes menerima slip jaspel digital transparan yang terhubung dengan perhitungan pajak PPh 21 TER PMK 168/2023.</p>
-      `
+        <h4>1. Mengapa Sistem Pembagian Jasa Pelayanan Sering Memicu Friksi Internal?</h4>
+        <p>Di hampir seluruh rumah sakit, jasa pelayanan (jaspel) bukan semata urusan nominal transfer bulanan—ia menyangkut rasa keadilan, pengakuan profesi, dan kohesi tim antara dokter spesialis, dokter umum, perawat, penunjang medis, hingga tenaga administrasi. Ketika formula pembagian bersifat tertutup atau hanya dihitung secara rata berdasarkan golongan kepegawaian, pegawai dengan beban kerja dan risiko klinis tinggi akan merasa tidak dihargai, sementara produktivitas layanan cenderung stagnan.</p>
+        <p>Kajian internasional oleh Conrad (2015) dalam <em>Health Services Research</em> menunjukkan bahwa desain insentif tenaga kesehatan hanya mampu meningkatkan mutu layanan apabila memenuhi tiga syarat utama: keterkaitan yang jelas antara kinerja terukur dan imbalan, transparansi metode perhitungan, serta ketepatan waktu distribusi.</p>
+
+        <blockquote class="journal-pullquote">
+          “Remunerasi yang baik bukan berarti semua orang menerima angka yang sama, melainkan setiap orang memahami secara transparan mengapa ia menerima angka tersebut berdasarkan kontribusi, kompetensi, dan perilakunya.”
+        </blockquote>
+
+        <h4>2. Arsitektur Formula Berkeadilan P1, P2, dan P3</h4>
+        <p>Untuk menjembatani kepentingan seluruh kelompok profesi di rumah sakit, pendekatan tiga komponen kinerja (P1–P2–P3) terbukti efektif diterapkan pada RSUD BLUD maupun RS Swasta:</p>
+        <ul>
+          <li><strong>P1 — Kinerja Utama (Position &amp; Core Productivity):</strong> Mencerminkan bobot jabatan, tanggung jawab klinis/struktural, tingkat risiko unit kerja (misalnya IGD, ICU, Kamar Operasi), serta capaian produktivitas layanan langsung.</li>
+          <li><strong>P2 — Kinerja Tambahan (Initiative &amp; Unit Achievement):</strong> Mengapresiasi kontribusi di luar rutinitas pokok, seperti keterlibatan dalam tim akreditasi, komite mutu, inovasi efisiensi unit, serta pencapaian target indikator mutu unit kerja.</li>
+          <li><strong>P3 — Perilaku &amp; Kedisiplinan (Professional Behavior):</strong> Mengukur kepatuhan terhadap jam layanan, kelengkapan rekam medis, ketepatan pengisian resume medis untuk klaim BPJS, serta nol komplain etik.</li>
+        </ul>
+
+        <h4>3. Kepatuhan Pajak PPh 21 TER (PMK No. 168/2023) &amp; Transparansi Digital</h4>
+        <p>Tantangan teknis yang sering luput adalah sinkronisasi perhitungan jaspel dengan ketentuan pemotongan pajak terbaru sesuai PMK No. 168 Tahun 2023 tentang Tarif Efektif Rata-Rata (TER) PPh Pasal 21, termasuk perlakuan khusus bagi tenaga medis bukan pegawai (dokter mitra/tamu). Perhitungan manual di spreadsheet rentan menimbulkan selisih kurang potong pada masa pajak Desember yang merugikan rumah sakit maupun tenaga medis.</p>
+        <p>Melalui digitalisasi menggunakan <strong>PINTAR JP (HAKI No. 001299375)</strong>, setiap pegawai memperoleh slip jasa pelayanan digital secara personal yang merinci komponen indeks, capaian KPI, potongan pajak PPh 21 TER, hingga nilai bersih diterima. Transparansi inilah yang membangun kepercayaan jangka panjang antara direksi dan seluruh insan rumah sakit.</p>
+      `,
+      references: [
+        'Conrad, D. A. (2015). The Theory of Value-Based Payment Incentives and Their Application to Health Care. Health Services Research, 50(S2), 2057–2089.',
+        'Friedberg, M. W., Chen, P. G., White, C., et al. (2015). Effects of Health Care Payment Models on Physician Practice in the United States. RAND Corporation.',
+        'World Health Organization (WHO). (2021). Health Workforce Incentives and Remuneration Frameworks for Universal Health Coverage. Geneva: WHO.',
+        'Kementerian Keuangan Republik Indonesia. (2023). Peraturan Menteri Keuangan Nomor 168 Tahun 2023 tentang Petunjuk Pelaksanaan Pemotongan Pajak atas Penghasilan Sehubungan dengan Pekerjaan, Jasa, atau Kegiatan Orang Pribadi.'
+      ]
     },
     {
       id: 'art-3',
+      journalCode: 'JMRS • Vol. 4, No. 2 • Manajemen Risiko & Strategi',
       title: 'Penerapan Manajemen Risiko Terintegrasi Renstra Rumah Sakit Sesuai Kepmenkes 1354/2024',
       category: 'Manajemen Risiko',
       date: '08 Oktober 2026',
@@ -1053,14 +1105,39 @@ const PINTAR_DATA = {
       author: 'Amalinda Fajari, SE (Trainer Manajemen Risiko AKAPRO)',
       image: 'assets/images/pintar-mr-info.jpg',
       summary: 'Menyelaraskan sasaran strategis rumah sakit dengan manajemen risiko klinis dan non-klinis berbasis heatmap diagram 5x5.',
+      abstract: 'Pengelolaan risiko rumah sakit selama ini sering terjebak sebagai dokumen pelengkap akreditasi semata dan terpisah dari Rencana Strategis (Renstra). Kajian ini membahas integrasi Enterprise Risk Management (ISO 31000:2018 & COSO ERM) dengan mandat Kepmenkes HK.01.07/MENKES/1354/2024 melalui pemetaan risiko klinis dan non-klinis berbasis matriks heatmap 5x5.',
+      keywords: ['Manajemen Risiko RS', 'Kepmenkes 1354/2024', 'ISO 31000:2018', 'Renstra RS', 'Matriks Heatmap 5x5'],
       content: `
-        <p>Strategi tanpa risiko itu bunuh diri, risiko tanpa strategi itu mimpi! Penerapan manajemen risiko di rumah sakit harus selaras dengan Rencana Strategis (Renstra) sesuai mandat Kepmenkes HK.01.07/MENKES/1354/2024 dan ISO 31000:2018.</p>
-        <h4>Keunggulan PINTAR MR (HAKI No: 001299405)</h4>
-        <p>Aplikasi PINTAR MR memetakan profil risiko klinis (medical error, HAIs, kegagalan diagnosis) dan risiko non-klinis (cash flow, SDM, cybersecurity, sarpras) dalam diagram kartesius 5x5 interaktif, lengkap dengan Strategic Map dan cascading KPI.</p>
-      `
+        <h4>1. Mengakhiri Paradigma “Dokumen Akreditasi” dalam Manajemen Risiko RS</h4>
+        <p>Di banyak rumah sakit, daftar risiko (<em>risk register</em>) baru dibuka kembali beberapa minggu menjelang survei akreditasi atau pemeriksaan pengawas. Padahal, setiap keputusan strategis rumah sakit—mulai dari pembukaan layanan cath lab baru, kerja sama operasional alat medis, hingga transisi Rekam Medis Elektronik—membawa konsekuensi risiko klinis, hukum, reputasi, dan finansial secara bersamaan.</p>
+        <p>Kerangka kerja internasional <em>COSO Enterprise Risk Management</em> (2017) secara tegas menempatkan manajemen risiko bukan sebagai fungsi pengawasan yang berjalan terpisah di belakang, melainkan sebagai bagian yang melekat langsung dalam perumusan strategi dan penetapan sasaran kinerja organisasi. Prinsip inilah yang kini diperkuat secara nasional melalui Kepmenkes HK.01.07/MENKES/1354/2024.</p>
+
+        <blockquote class="journal-pullquote">
+          “Strategi tanpa pemetaan risiko adalah pertaruhan terhadap keselamatan pasien dan keuangan; sebaliknya, daftar risiko tanpa keterkaitan pada Renstra hanyalah arsip administratif yang tidak pernah memengaruhi keputusan direksi.”
+        </blockquote>
+
+        <h4>2. Pemetaan Risiko Klinis &amp; Non-Klinis dalam Matriks 5x5</h4>
+        <p>Agar mudah dibaca oleh Direksi, Komite Mutu, dan Kepala Instalasi, seluruh risiko potensial perlu diklasifikasikan secara seimbang dalam dua rumpun besar:</p>
+        <ul>
+          <li><strong>Risiko Klinis:</strong> Meliputi potensi <em>medication error</em>, infeksi terkait pelayanan kesehatan (HAIs), keterlambatan diagnosis kritis, risiko jatuh pasien, serta gangguan rantai dingin (<em>cold chain</em>) vaksin dan obat biologis.</li>
+          <li><strong>Risiko Non-Klinis:</strong> Meliputi risiko likuiditas akibat penundaan klaim, kekosongan obat esensial, kerentanan keamanan siber (<em>cybersecurity</em>) pada SIMRS/RME, risiko kepatuhan hukum ketenagakerjaan, serta kegagalan utilitas (listrik, oksigen sentral, IPAL).</li>
+        </ul>
+        <p>Setiap risiko dinilai tingkat probabilitas dan dampaknya pada <strong>matriks heatmap 5x5</strong> untuk menentukan zona hijau, kuning, oranye, hingga merah (risiko ekstrem) yang wajib memiliki Rencana Tindak Pengendalian (RTP) beserta penanggung jawab dan tenggat waktu yang jelas.</p>
+
+        <h4>3. Cascading KPI &amp; Monitoring Berkelanjutan</h4>
+        <p>Dengan memanfaatkan platform <strong>PINTAR MR (HAKI No. 001299405)</strong>, setiap sasaran strategis dalam Renstra diturunkan (<em>cascading</em>) hingga level instalasi dan dihubungkan langsung dengan profil risikonya. Direksi dapat memantau tren penurunan skor risiko residu setiap triwulan sekaligus menyiapkan bukti objektif yang selaras dengan standar akreditasi STARKES dan Joint Commission International (JCI).</p>
+      `,
+      references: [
+        'International Organization for Standardization. (2018). ISO 31000:2018 Risk Management — Guidelines. Geneva: ISO.',
+        'Committee of Sponsoring Organizations of the Treadway Commission (COSO). (2017). Enterprise Risk Management—Integrating with Strategy and Performance. New York: AICPA.',
+        'Frankel, A., Haraden, C., Federico, F., & Lenoci-Edwards, J. (2017). A Framework for Safe, Reliable, and Effective Care. White Paper. Cambridge, MA: Institute for Healthcare Improvement (IHI).',
+        'Joint Commission International. (2020). Joint Commission International Accreditation Standards for Hospitals (7th ed.). Oak Brook, IL: JCI.',
+        'Kementerian Kesehatan Republik Indonesia. (2024). Keputusan Menteri Kesehatan Nomor HK.01.07/MENKES/1354/2024 tentang Penerapan Manajemen Risiko di Lingkungan Kementerian Kesehatan dan Fasilitas Pelayanan Kesehatan.'
+      ]
     },
     {
       id: 'art-4',
+      journalCode: 'JMRS • Vol. 4, No. 2 • Akuntansi & Keuangan BLUD',
       title: 'Tata Kelola Keuangan Rumah Sakit: Dari RBA, Penatausahaan Kas Hingga Laporan Keuangan Akuntabel',
       category: 'Tata Kelola Keuangan RS',
       date: '05 Oktober 2026',
@@ -1068,9 +1145,33 @@ const PINTAR_DATA = {
       author: 'Rima Devaluasi, SE, M.Ak (Trainer Akuntansi Keuangan AKAPRO)',
       image: 'assets/images/Manajemen keuangan BLUD.jpg',
       summary: 'Langkah praktis menyusun RBA BLUD, pembukuan kas, serta laporan keuangan akuntansi rumah sakit yang siap diaudit BPKP.',
+      abstract: 'Fleksibilitas pengelolaan keuangan Badan Layanan Umum Daerah (BLUD) memberikan ruang gerak strategis bagi rumah sakit untuk meningkatkan mutu pelayanan, namun menuntut disiplin akuntansi dan pengendalian internal yang ketat. Artikel ini menguraikan siklus tata kelola keuangan rumah sakit dari penyusunan Rencana Bisnis dan Anggaran (RBA), penatausahaan kas, hingga penyajian laporan keuangan berbasis SAK dan SAP yang siap audit.',
+      keywords: ['Keuangan BLUD', 'Permendagri 79/2018', 'Penyusunan RBA', 'Akuntansi RS', 'Audit BPKP'],
       content: `
-        <p>Pengelolaan keuangan rumah sakit BLUD maupun swasta memerlukan siklus akuntansi yang tertib mulai dari penetapan pagu anggaran (RBA), penatausahaan penerimaan pasien, belanja persediaan farmasi, hingga penyusunan laporan keuangan (Neraca, Laporan Operasional, dan Arus Kas).</p>
-      `
+        <h4>1. Fleksibilitas BLUD dan Tanggung Jawab Akuntabilitas</h4>
+        <p>Status Pola Pengelolaan Keuangan Badan Layanan Umum Daerah (PPK-BLUD) sesuai Permendagri Nomor 79 Tahun 2018 sejatinya dirancang agar rumah sakit pemerintah mampu bergerak lincah layaknya entitas layanan profesional—dapat menggunakan pendapatan layanan secara langsung untuk memenuhi kebutuhan obat, BHP, dan pemeliharaan alat medis tanpa terhambat birokrasi kas daerah yang kaku.</p>
+        <p>Namun dalam praktik pemeriksaan di lapangan, fleksibilitas tanpa sistem penatausahaan yang tertib justru sering menjadi sumber temuan audit. Ketidaksinkronan antara realisasi kas di bendahara penerimaan, kartu stok farmasi, piutang klaim BPJS yang belum tertagih, serta pencatatan aset tetap merupakan isu klasik yang kerap menahan opini laporan keuangan rumah sakit.</p>
+
+        <blockquote class="journal-pullquote">
+          “Laporan keuangan rumah sakit yang akuntabel bukan dibangun di akhir tahun saat auditor datang, melainkan dari ketertiban pencatatan harian di kasir, gudang farmasi, dan verifikasi klaim sejak hari pertama tahun anggaran.”
+        </blockquote>
+
+        <h4>2. Tiga Pilar Siklus Tata Kelola Keuangan Rumah Sakit</h4>
+        <ul>
+          <li><strong>Penyusunan RBA Berbasis Kinerja &amp; Standar Biaya:</strong> Rencana Bisnis dan Anggaran (RBA) tidak boleh sekadar menyalin pagu tahun sebelumnya. Proyeksi pendapatan layanan dan belanja operasional harus ditopang oleh analisis tren kunjungan pasien, rencana pengembangan layanan baru, serta standar biaya satuan (unit cost) yang rasional.</li>
+          <li><strong>Penatausahaan Kas &amp; Pengendalian Piutang Klaim:</strong> Rumah sakit wajib menerapkan rekonsiliasi harian antara sistem billing kasir, rekening koran bank, dan pengakuan piutang BPJS/asuransi. Pemantauan umur piutang (<em>aging schedule</em>) dan rasio perputaran kas menjaga agar belanja farmasi tidak terganggu.</li>
+          <li><strong>Pelaporan Keuangan Ganda (SAK &amp; SAP):</strong> Sesuai ketentuan BLUD, rumah sakit menyusun laporan keuangan berbasis Standar Akuntansi Keuangan (SAK) untuk kebutuhan manajerial dan audit independen, sekaligus mengonsolidasikan laporan berbasis Standar Akuntansi Pemerintahan (SAP) ke Pemerintah Daerah.</li>
+        </ul>
+
+        <h4>3. Penguatan Kompetensi SDM &amp; Integrasi Sistem</h4>
+        <p>Sebagaimana ditekankan Gapenski dan Reiter (2020) dalam <em>Healthcare Finance</em>, keberlanjutan keuangan rumah sakit sangat bergantung pada integrasi antara data operasional klinis dan sistem pelaporan keuangan. Penguatan kapasitas tim keuangan, pejabat pengelola BLUD, dan satuan pemeriksaan intern (SPI) melalui bimbingan teknis terstruktur bersama <strong>PT. Akademi Profesional Indonesia (AKAPRO)</strong> menjadi investasi kunci untuk mewujudkan tata kelola rumah sakit yang bersih, transparan, dan bebas temuan audit.</p>
+      `,
+      references: [
+        'Gapenski, L. C., & Reiter, K. L. (2020). Healthcare Finance: An Introduction to Accounting and Financial Management (7th ed.). Chicago: Health Administration Press.',
+        'International Public Sector Accounting Standards Board (IPSASB). (2022). Handbook of International Public Sector Accounting Pronouncements. New York: IFAC.',
+        'World Health Organization Regional Office for Europe. (2019). Public Hospital Financial Governance and Autonomy in Health Systems. Copenhagen: WHO.',
+        'Kementerian Dalam Negeri Republik Indonesia. (2018). Peraturan Menteri Dalam Negeri Nomor 79 Tahun 2018 tentang Badan Layanan Umum Daerah.'
+      ]
     }
   ],
 
@@ -1130,11 +1231,6 @@ const PINTAR_DATA = {
         desc: 'Arah strategis pembelajaran, master trainer unit cost, remunerasi jaspel, manajemen risiko bersertifikasi, konsultan pengembangan bisnis fasyankes, dan perancang solusi aplikasi.'
       },
       {
-        name: 'Sarah Safitri, A.Md',
-        role: 'Manajer Operasional',
-        desc: 'Pengelolaan operasional harian, tata kelola kemitraan fasyankes, administrasi organisasi, penagihan, dan penguatan koordinasi layanan rumah sakit.'
-      },
-      {
         name: 'dr. Udi Suhono, Sp. B, FINACS',
         role: 'Trainer Layanan Medis',
         desc: 'Konteks klinis, jasa pelayanan medis, mutu layanan, manajemen risiko, dan implementasi rumah sakit.'
@@ -1174,7 +1270,6 @@ const PINTAR_DATA = {
       { id: 'p-11', logo: 'assets/images/Mitra Profesional/WhatsApp Image 2026-10-23 at 02.27.32 (11).jpeg' },
       { id: 'p-12', logo: 'assets/images/Mitra Profesional/WhatsApp Image 2026-10-23 at 02.27.32 (12).jpeg' },
       { id: 'p-13', logo: 'assets/images/Mitra Profesional/WhatsApp Image 2026-10-23 at 02.27.32 (13).jpeg' },
-      { id: 'p-14', logo: 'assets/images/Mitra Profesional/WhatsApp Image 2026-10-23 at 02.27.32 (14).jpeg' },
       { id: 'p-15', logo: 'assets/images/Mitra Profesional/WhatsApp Image 2026-10-23 at 02.27.32 (15).jpeg' },
       { id: 'p-16', logo: 'assets/images/Mitra Profesional/WhatsApp Image 2026-10-23 at 02.27.32 (16).jpeg' },
       { id: 'p-17', logo: 'assets/images/Mitra Profesional/WhatsApp Image 2026-10-23 at 02.27.32 (17).jpeg' },

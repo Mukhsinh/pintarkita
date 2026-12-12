@@ -3,7 +3,7 @@
    Color Palette: Deep Royal Blue, Electric Azure, Sunset Amber, Cloud Pearl
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+/* Fonts loaded via index.html <link> for faster First Contentful Paint */
 
 :root {
   /* Brand Primary Colors */
@@ -18,9 +18,9 @@
   --color-accent-light: #FFF2E8;
   --color-accent-gold: #FFA800;
 
-  /* Neutral & Dark System */
-  --color-dark: #0F172A;
-  --color-dark-muted: #334155;
+  /* Neutral & Dark System (Refined Executive Navy-Slate) */
+  --color-dark: #122B57;
+  --color-dark-muted: #2C4366;
   --color-text-body: #475569;
   --color-text-muted: #64748B;
   --color-border: rgba(226, 232, 240, 0.85);
@@ -52,9 +52,9 @@
   --radius-xl: 32px;
   --radius-full: 9999px;
 
-  /* Fonts */
+  /* Fonts (Clean, Elegant, Executive Sans) */
   --font-main: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-heading: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 }
 
 /* Base Reset & Box Sizing */
@@ -69,6 +69,7 @@ html {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
   overflow-x: hidden;
   max-width: 100%;
 }
@@ -77,12 +78,12 @@ body {
   font-family: var(--font-main);
   background-color: var(--bg-body);
   background-image: 
-    radial-gradient(at 0% 0%, rgba(37, 117, 252, 0.08) 0px, transparent 50%),
-    radial-gradient(at 100% 0%, rgba(255, 106, 0, 0.06) 0px, transparent 50%),
-    radial-gradient(at 50% 100%, rgba(0, 82, 212, 0.05) 0px, transparent 50%);
-  background-attachment: fixed;
+    radial-gradient(at 0% 0%, rgba(37, 117, 252, 0.06) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(255, 106, 0, 0.04) 0px, transparent 50%),
+    radial-gradient(at 50% 100%, rgba(0, 82, 212, 0.04) 0px, transparent 50%);
   color: var(--color-text-body);
-  line-height: 1.6;
+  line-height: 1.65;
+  letter-spacing: -0.008em;
   min-height: 100vh;
   padding-bottom: 90px; /* Space for bottom navigation */
   overflow-x: hidden;
@@ -94,7 +95,8 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   color: var(--color-dark);
   font-weight: 700;
-  line-height: 1.25;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
 }
 
 p {
@@ -419,4 +421,30 @@ select.form-control {
   background: rgba(241, 245, 249, 0.6);
   border-top: 1px solid rgba(226, 232, 240, 0.8);
   border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+
+/* ==========================================================================
+   RENDERING PERFORMANCE & ACCESSIBILITY OPTIMIZATIONS (Zero Visual Change)
+   ========================================================================== */
+.book-showcase-section,
+.partners-showcase-section,
+.uc-lp-why-section,
+.uc-lp-insights-section,
+.uc-lp-sim-section,
+.profil-legal-panel,
+.profil-team-block,
+.pelatihan-benefits-band,
+.galeri-bottom-band {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .partners-marquee-track {
+    animation-duration: 120s;
+  }
 }
